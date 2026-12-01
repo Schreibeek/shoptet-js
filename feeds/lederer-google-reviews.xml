@@ -1,0 +1,2957 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:vc="http://www.w3.org/2007/XMLSchema-versioning" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.google.com/shopping/reviews/schema/product/2.4/product_reviews.xsd">
+  <version>2.4</version>
+  <publisher>
+    <name>Lukáš Lederer</name>
+    <favicon>https://www.lukaslederer.cz/favicon.ico</favicon>
+  </publisher>
+  <reviews>
+    <review>
+      <review_id>ll-52b76d16d1e6b6b5</review_id>
+      <reviewer>
+        <name>Lucie</name>
+      </reviewer>
+      <review_timestamp>2026-04-24T12:00:00+02:00</review_timestamp>
+      <content>Nebyla jsem příznivce bezoplachových kondicionérů dokud jsem nezačala používat tento. Je to naprosto skvělý produkt,po kterém jdou vlasy krásně rozčesat a po úpravě vypadají jako ze salonu. Naprosto doporučuji 👍👍👍</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-CITTRAVA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-CITTRAVA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na poškozené vlasy Lerdee Citronová tráva 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-07583e9be34e231e</review_id>
+      <reviewer>
+        <name>Lucie</name>
+      </reviewer>
+      <review_timestamp>2026-04-24T12:00:00+02:00</review_timestamp>
+      <content>Mám pokožku se sklonem k velké suchosti a mírnou počáteční seboreu a tento šampon mi zachraňuje vlasy i pokožku 🙏 Pokožka nesvědi, vlasy jsou lesklé a netřepí se , skvělý šampon 👍</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-MALSIPRE</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-MALSIPRE</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon pro podporu růstu Lerdee Malachit, síra a přeslička 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5a9c0ebbc74bd53a</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2026-04-10T12:00:00+02:00</review_timestamp>
+      <content>+ Nejlepší</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-designme/designme-puff-me--volumizing-mousse-250-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879001685</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879001685</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879001685</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Objemová pěna DESIGNME PUFF.ME  VOLUMIZING MOUSSE 250 ML</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-designme/designme-puff-me--volumizing-mousse-250-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6056b5cc1eb57d30</review_id>
+      <reviewer>
+        <name>Eliška Dolanová</name>
+      </reviewer>
+      <review_timestamp>2026-04-07T12:00:00+02:00</review_timestamp>
+      <content>Mám dost mastnou pokožku a tenhle šampon je fakt záchrana. Myju vlasy ob den a s tímhle to úplně v pohodě dávám, nemusím mýt každej den jako dřív. Za mě fakt super pomocník!</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-menthol-no-10/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>915</mpn>
+            </mpns>
+            <skus>
+              <sku>915</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon pro jemné a mastící se vlasy ZENZ Shampoo Menthol No.10 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-menthol-no-10/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-971aebc3dcd595de</review_id>
+      <reviewer>
+        <name>Eliška Dolanová</name>
+      </reviewer>
+      <review_timestamp>2026-04-07T12:00:00+02:00</review_timestamp>
+      <content>Lepší suchej šampon fakt neexistuje. Vlasy jsou po něm hned fresh a jako bonus naprosto božsky voní! Rozhodně doporučuju všema deseti.</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-airwash-dry-shampoo-118-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>4422</mpn>
+            </mpns>
+            <skus>
+              <sku>4422</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Suchý šampon K18 AirWash dry shampoo 118 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-airwash-dry-shampoo-118-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-201084a0642b9d7e</review_id>
+      <reviewer>
+        <name>Barbora Vagaiová</name>
+      </reviewer>
+      <review_timestamp>2026-01-16T12:00:00+01:00</review_timestamp>
+      <content>Nejlepší kondicionér, jaký jsem kdy měla. Snadná aplikace, bezoplachový, přírodní, nádherně voní. Vlasy jsou po něm naprosto perfektní 😍 Doporučuji, tohle je 🔝 produkt na vlasy.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-CITTRAVA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-CITTRAVA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na poškozené vlasy Lerdee Citronová tráva 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-af94d5f4db9ba0df</review_id>
+      <reviewer>
+        <name>Karolína</name>
+      </reviewer>
+      <review_timestamp>2025-12-14T12:00:00+01:00</review_timestamp>
+      <content>Skvělý pudr, který nezatěžuje vlasy.</content>
+      <review_url type="group">https://www.lukaslederer.cz/embrace-styling/nude-pudrovy-sprej--nude-powder-spray/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>467</mpn>
+            </mpns>
+            <skus>
+              <sku>467</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Nude pudrový sprej Authentic Beauty Concept Nude Powder Spray 15 g</product_name>
+          <product_url>https://www.lukaslederer.cz/embrace-styling/nude-pudrovy-sprej--nude-powder-spray/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-e0f43b2619a57433</review_id>
+      <reviewer>
+        <name>Karolína Veselá</name>
+      </reviewer>
+      <review_timestamp>2025-12-13T12:00:00+01:00</review_timestamp>
+      <content>Dodá objem, nezatěžuje, vlasy vypadají zdravě.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>341</mpn>
+            </mpns>
+            <skus>
+              <sku>341</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon na objem Authentic Beauty Concept Amplify Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-c4dfa43a57489d96</review_id>
+      <reviewer>
+        <name>Jaroslava Knotková</name>
+      </reviewer>
+      <review_timestamp>2025-11-11T12:00:00+01:00</review_timestamp>
+      <content>Nejlepší šampon jaký jsem kdy měla. 
+Naprosto zklidní vlasovou pokožku.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-MALSIPRE</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-MALSIPRE</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon pro podporu růstu Lerdee Malachit, síra a přeslička 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-61c0b03e7f657216</review_id>
+      <reviewer>
+        <name>Eva</name>
+      </reviewer>
+      <review_timestamp>2025-11-08T12:00:00+01:00</review_timestamp>
+      <content>Úžasný šampon s tak krásnou vůní. S touto značkou jsem maximálně spokojena, ač cena je vyšší. Šampon krásně pění a vlasy jsou pak po umytí i hebké.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--sampon-glow-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>320</mpn>
+            </mpns>
+            <skus>
+              <sku>320</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Rozjasňující šampon Authentic Beauty Concept Glow Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--sampon-glow-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-3410581a3ae17dce</review_id>
+      <reviewer>
+        <name>Martina</name>
+      </reviewer>
+      <review_timestamp>2025-11-06T12:00:00+01:00</review_timestamp>
+      <content>Jsem maximálně spokojená!! Po doporučení jsem vyzkoušela na své dlouhodobé potíže se svěděním pokožky hlavy a s lupy(vyzkoušela už jsem spoustu různých produktů, ale bez výsledku) Po pár umytích tímto šamponem bylo po problému. Paráda! Mockrát děkuji!</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-MALSIPRE</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-MALSIPRE</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon pro podporu růstu Lerdee Malachit, síra a přeslička 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-cde16246c320fc01</review_id>
+      <reviewer>
+        <name>Jana Kokešová</name>
+      </reviewer>
+      <review_timestamp>2025-10-13T12:00:00+02:00</review_timestamp>
+      <content>Miluju tento kondicionér, používám na střídačku s hydratačním kondicionérem. Tento mi více zjemní vlasy. Kondicionér do vlasů začesávám hřebenem a ten výsledek je boží, vlasy jsou jako ze salónu.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--kondicioner-glow-conditioner-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>326</mpn>
+            </mpns>
+            <skus>
+              <sku>326</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Rozjasňující kondicionér Authentic Beauty Concept Glow Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--kondicioner-glow-conditioner-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5ff05a57b5c4a9e2</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-09-25T12:00:00+02:00</review_timestamp>
+      <content>+ Velmi příjemný, vlasy krásné.</content>
+      <review_url type="group">https://www.lukaslederer.cz/kondicionery-a-vlasova-pece-designme/kondicioner-pro-jemne-vlasy-designme-puff-me-volumizing-conditioner-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879000022</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879000022</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879000022</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Kondicionér pro jemné vlasy DESIGNME PUFF.ME VOLUMIZING CONDITIONER 300 ML</product_name>
+          <product_url>https://www.lukaslederer.cz/kondicionery-a-vlasova-pece-designme/kondicioner-pro-jemne-vlasy-designme-puff-me-volumizing-conditioner-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-be3fece3e7bc83a0</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-09-25T12:00:00+02:00</review_timestamp>
+      <content>- Trošku vlasy v "cucku", budu zkoušet dál aplikovat:)</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-designme/designme-puff-me-volumizing-powder-light-9-g/</review_url>
+      <ratings>
+        <overall min="1" max="5">3</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879000084</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879000084</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879000084</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Lehký objemový pudr DESIGNME PUFF.ME VOLUMIZING POWDER LIGHT 9 G</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-designme/designme-puff-me-volumizing-powder-light-9-g/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5269a018eb49626b</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-09-25T12:00:00+02:00</review_timestamp>
+      <content>+ Vlasy silnější, lesklé, jsem spokojená.</content>
+      <review_url type="group">https://www.lukaslederer.cz/sampony-designme/designme-puff-me-volumizing-shampoo-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879000015</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879000015</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879000015</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Objemový šampon DESIGNME PUFF.ME VOLUMIZING SHAMPOO 300 ML</product_name>
+          <product_url>https://www.lukaslederer.cz/sampony-designme/designme-puff-me-volumizing-shampoo-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-bcc3052de4c3ca94</review_id>
+      <reviewer>
+        <name>Linda</name>
+      </reviewer>
+      <review_timestamp>2025-08-08T12:00:00+02:00</review_timestamp>
+      <content>Mám vlasy jemné, konce vysušené a tento šampon mi je opravdu hydratuje jako jeden z mála. Zkoušela jsem mnoho jiných….když byl šampon, který hydratoval, tak mi je zatěžoval. Takže dávam 10/10 po více jak měsíčním zkoušení.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-BEZKVETSIP</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-BEZKVETSIP</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na suché a poškozené vlasy Lerdee Bezový květ a šípek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-ea8e1b0606255b78</review_id>
+      <reviewer>
+        <name>Ludmila</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Hledala jsem už dlouho přírodní péči o vlasy, která by byla nejen šetrná, ale také cenově dostupná. Po dlouhém zkoušení jsem narazila na novou značku Lerdee a musím říct, že jsem absolutně nadšená.
+Zkusila jsem šampon i kondicionér a moje vlasy jsou po nich přesně takové, jaké chci. Jsou hebké, lesklé a na dotek krásně jemné, ale přitom neztrácejí na objemu. Šampon krásně pění a kondicionér vlasy skvěle vyživí, aniž by je zatížil.
+Velké plus je pro mě přírodní složení. Už se nemusím bát, že na vlasy dávám zbytečnou chemii. Navíc mě velmi příjemně překvapila přijatelná cena. Za takovou kvalitu bych čekala, že si připlatím, ale tady se mi potvrzuje, že to jde i jinak.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-aa17a040499905c5</review_id>
+      <reviewer>
+        <name>Matěj</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Tenhle šampon je fakt super, umyje vlasy do hloubky, ale přitom nevysuší pokožku hlavy. Vlasy jsou lehčí, nezplihnou hned a vydrží mi déle čisté. Lípa to nějak zklidňuje, heřmánek zase dodá jemnost. Vůně je přírodní, nechemická, a to mi vyhovuje.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-28bbeeb5d0bea55f</review_id>
+      <reviewer>
+        <name>Karin</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Za mě top!</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6c40268fde762a7c</review_id>
+      <reviewer>
+        <name>Barbora</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Vlasy se mi normálně mastí hrozně rychle, ale teďka mi vydrží klidně o den až dva dýl fresh. Příjemně voní a nezatěžuje, takže za mě spokojenost.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-8e5f1f2dd9ee4843</review_id>
+      <reviewer>
+        <name>Natálie</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Kvalitní produkt, dobře se po tom rozčesávají vlasy, vlasy jsou po produktu krásně vyživené.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MATA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MATA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na mastné vlasy Lerdee Máta 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-fa62263fd4a00378</review_id>
+      <reviewer>
+        <name>Jana</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Mám jemné vlasy, které se rychle mastí, a tenhle kondicionér je pro mě zázrak. Osvěží pokožku hlavy, mám pocit, že vlasy jsou dlouho čisté a navíc vypadají déle svěže. Jako bonus má jemnou, příjemně chladivou vůni máty.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MATA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MATA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na mastné vlasy Lerdee Máta 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-c95911c1615e0c48</review_id>
+      <reviewer>
+        <name>Karin</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Super, střídám s mandarinkou a jsem nejvíc spoko!</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MATA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MATA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na mastné vlasy Lerdee Máta 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-179092d5ebafb43a</review_id>
+      <reviewer>
+        <name>Barbora</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Super rychlá péče. Nádherná vůně, pocitově chladivý efekt díky mátě. Opravdu lehce se vlasy rozčesávají. 🤩</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MATA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MATA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na mastné vlasy Lerdee Máta 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-b78a1113e767b6cc</review_id>
+      <reviewer>
+        <name>Jana</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Vlasy se po něm snadno rozčesávají, jsou hladké a lesklé. Navíc nádherně voní po mandarinkách, což je hned po ránu skvělý start. Lehké složení vlasy nezatěžuje, takže se hodí na běžné používání.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MANDARIN</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MANDARIN</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na normální vlasy Lerdee Mandarinka 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-35b8860c7e821818</review_id>
+      <reviewer>
+        <name>Karin</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Můj nový must have! Nejlepší! ♥️</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MANDARIN</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MANDARIN</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na normální vlasy Lerdee Mandarinka 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-f4fea398e3444487</review_id>
+      <reviewer>
+        <name>Jana</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Po používání jsou vlasy hladší a konečky se tolik netřepí. Citronová tráva dodá svěžest a vůně je příjemná, ale ne příliš silná. Skvělé, když potřebujete vlasy trochu zregenerovat.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-CITTRAVA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-CITTRAVA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na poškozené vlasy Lerdee Citronová tráva 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-poskozene-vlasy-lerdee-citronova-trava-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-691efc2fae5189c8</review_id>
+      <reviewer>
+        <name>Jana</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Pomáhá, aby vlny držely tvar a nebyly rozlítané. Vlasy jsou po něm jemné, lesklé a nezatížené. Vůně je květinová, ale ne příliš výrazná, takže neruší.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-vlnite-vlasy-lerdee-geranium-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-GERANIUM</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-GERANIUM</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na vlnité vlasy Lerdee Geranium 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-vlnite-vlasy-lerdee-geranium-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-22a05b99eec416a6</review_id>
+      <reviewer>
+        <name>Libor</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Byl mi doporučen kvůli obsahu síry na seboreu a jak už mi dlouho nic nepomohlo, tak teď mám čisté černé trička. Nechápu ale sedí mi velmi! Super!!</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-MALSIPRE</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-MALSIPRE</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon pro podporu růstu Lerdee Malachit, síra a přeslička 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6a2c1abd144e22bd</review_id>
+      <reviewer>
+        <name>Jana</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Používám ho pravidelně a mám pocit, že mi vlasy začaly růst rychleji a jsou pevnější u kořínků. Šampon krásně čistí, ale nevysušuje, a ta bylinkovo-minerální vůně je příjemná. Konečně produkt, který funguje!</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-MALSIPRE</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-MALSIPRE</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon pro podporu růstu Lerdee Malachit, síra a přeslička 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-pro-podporu-rustu-lerdee-malachit--sira-a-preslicka-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-f2ef0a0a4a622295</review_id>
+      <reviewer>
+        <name>Matěj</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Vlasy jsem měl suché a bez lesku, ale po pár použitích jsou hebčí, vypadají zdravěji a lépe se rozčesávají. Šampon dobře pění, nevysušuje pokožku a má příjemnou jemnou vůni. Ideální, když potřebujete vlasy trochu vzpružit.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-BEZKVETSIP</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-BEZKVETSIP</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na suché a poškozené vlasy Lerdee Bezový květ a šípek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-b91eb6678695dc9f</review_id>
+      <reviewer>
+        <name>Eva</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Šampón používám měsíc, vlasy ožili, jsou na pohled lesklejší a zdravější.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-BEZKVETSIP</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-BEZKVETSIP</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na suché a poškozené vlasy Lerdee Bezový květ a šípek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-suche-a-poskozene-vlasy-lerdee-bezovy-kvet-a-sipek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-39d51d4ffdc8137c</review_id>
+      <reviewer>
+        <name>Matěj</name>
+      </reviewer>
+      <review_timestamp>2025-08-05T12:00:00+02:00</review_timestamp>
+      <content>Po pár umytích zmizely lupy i nepříjemné svědění. Vlasy jsou po něm čisté, lehké a pokožka hlavy je v pohodě. Má svěží, trochu bylinkovou vůni a stačí ho použít jen párkrát týdně, aby se efekt udržel.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-proti-lupum-lerdee-lazvor-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-ZAZVOR</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-ZAZVOR</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon proti lupům Lerdee Zázvor 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-proti-lupum-lerdee-lazvor-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-c70436d4c2b84bf5</review_id>
+      <reviewer>
+        <name>Eva S.</name>
+      </reviewer>
+      <review_timestamp>2025-08-04T12:00:00+02:00</review_timestamp>
+      <content>Šampon jsem si koupila hlavně kvůli složení. Po několika použitích mám pocit, že se mi vlasy méně mastí a celkově působí silnější. Co mě ale hned zaujalo, je vůně – je fakt příjemná, taková svěží, bylinková, ale ne vtíravá. Vlasy po umytí krásně voní i druhý den. Zkouším i dvojí mytí, jak se doporučuje, a zdá se, že to funguje. Jsem zvědavá na dlouhodobější výsledky.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-d7b61d769270429b</review_id>
+      <reviewer>
+        <name>Eva S.</name>
+      </reviewer>
+      <review_timestamp>2025-08-04T12:00:00+02:00</review_timestamp>
+      <content>Složení u mě vyhrálo na plné čáře. Vlasy nejsou zatížené, jdou dobře rozčesat a ta mátová vůně je úžasná. Používám po každém mytí a zatím rozhodně spokojenost.</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MATA</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MATA</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na mastné vlasy Lerdee Máta 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-mastne-vlasy-lerdee-mata-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4e60888b509b844e</review_id>
+      <reviewer>
+        <name>Petra</name>
+      </reviewer>
+      <review_timestamp>2025-07-22T12:00:00+02:00</review_timestamp>
+      <content>skvělý, krásně voní po mandarinkách celý den. chci si sníst vlasy :D</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-BK-MANDARIN</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-BK-MANDARIN</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní bezoplachový kondicionér na normální vlasy Lerdee Mandarinka 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/bezoplachovy-kondicioner-na-normalni-vlasy-lerdee-mandarinka-200-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-47ce15116234a5f7</review_id>
+      <reviewer>
+        <name>Pavel</name>
+      </reviewer>
+      <review_timestamp>2025-07-16T12:00:00+02:00</review_timestamp>
+      <content>Šampon zkouším zatím pár dnů, ale pocit super. Hodně hezky voní, tak akorát pění a zatím maximální spokojenost, vlasy po něm takové dobré na omak 👍👍</content>
+      <review_url type="group">https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>LERDEE-S-LIPAHER</mpn>
+            </mpns>
+            <skus>
+              <sku>LERDEE-S-LIPAHER</sku>
+            </skus>
+            <brands>
+              <brand>Lerdee</brand>
+            </brands>
+          </product_ids>
+          <product_name>Přírodní šampon na mastné vlasy Lerdee Lípa a heřmánek 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/lerdee/sampon-na-mastne-vlasy-lerdee-lipa-a-hermanek-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-77518f73345f06de</review_id>
+      <reviewer>
+        <name>Martina</name>
+      </reviewer>
+      <review_timestamp>2025-07-14T12:00:00+02:00</review_timestamp>
+      <content>Rozhodně jsem velmi spokojená a doporučuji.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>909</mpn>
+            </mpns>
+            <skus>
+              <sku>909</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Ošetřující hydratační šampon Zenz Shampoo Deep Wood No.07 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-bfb37fe49db071bd</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-06-21T12:00:00+02:00</review_timestamp>
+      <content>+ Nezatěžuje vlasy
++ Vlasy se snadno rozčesávají
++ Termoochrana</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-designme/designme-fab-me-leave-in-treatment-230-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879000169</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879000169</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879000169</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová péče s termo ochranou  DESIGNME FAB.ME LEAVE-IN TREATMENT 230 ML</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-designme/designme-fab-me-leave-in-treatment-230-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-893ce26124e14538</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-06-07T12:00:00+02:00</review_timestamp>
+      <content>- Žádné</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-designme/designme-gloss-me-hair-serum-25-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>842879001807</gtin>
+            </gtins>
+            <mpns>
+              <mpn>DME842879000283</mpn>
+            </mpns>
+            <skus>
+              <sku>DME842879000283</sku>
+            </skus>
+            <brands>
+              <brand>DESIGNME</brand>
+            </brands>
+          </product_ids>
+          <product_name>Obnovující vlasové sérum DESIGNME GLOSS.ME HAIR SERUM 25 ML</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-designme/designme-gloss-me-hair-serum-25-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-b655ee84eb62382a</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-05-14T12:00:00+02:00</review_timestamp>
+      <content>Vše ok</content>
+      <review_url type="group">https://www.lukaslederer.cz/vitaminy-a-mineraly/natios-magnesium-bisglycinate-1000-mg-b6--90-veg--kapsli-elem--horcik-200-mg/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>8594197630147</gtin>
+            </gtins>
+            <mpns>
+              <mpn>NATNAT0147</mpn>
+            </mpns>
+            <skus>
+              <sku>NATNAT0147</sku>
+            </skus>
+            <brands>
+              <brand>Natios</brand>
+            </brands>
+          </product_ids>
+          <product_name>NATIOS Magnesium Bisglycinate 1000 mg + B6, (svaly, nervy, kosti, cévy, imunita) 90 veg. kapslí, (elem. hořčík 200 mg)</product_name>
+          <product_url>https://www.lukaslederer.cz/vitaminy-a-mineraly/natios-magnesium-bisglycinate-1000-mg-b6--90-veg--kapsli-elem--horcik-200-mg/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5ca4b4c3fd15c0d3</review_id>
+      <reviewer>
+        <name>Zákazník</name>
+      </reviewer>
+      <review_timestamp>2025-04-16T12:00:00+02:00</review_timestamp>
+      <content>+ Zatím jen krátce, ale věřím, že to je kvalitní produkt.</content>
+      <review_url type="group">https://www.lukaslederer.cz/zdravi-a-krasa/natios-milk-thistle-extract--ostropestrec--5000-mg--extra-strength--90-veganskych-kapsli/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>8594197631373</gtin>
+            </gtins>
+            <mpns>
+              <mpn>NATNAT1373</mpn>
+            </mpns>
+            <skus>
+              <sku>NATNAT1373</sku>
+            </skus>
+            <brands>
+              <brand>Natios</brand>
+            </brands>
+          </product_ids>
+          <product_name>NATIOS Milk Thistle Extract, Ostropestřec, 5000 mg, Extra Strength, (zdravá funkce jater) 90 veganských kapslí</product_name>
+          <product_url>https://www.lukaslederer.cz/zdravi-a-krasa/natios-milk-thistle-extract--ostropestrec--5000-mg--extra-strength--90-veganskych-kapsli/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4d40f67beea1f7e5</review_id>
+      <reviewer>
+        <name>Andrea S.</name>
+      </reviewer>
+      <review_timestamp>2025-03-17T12:00:00+01:00</review_timestamp>
+      <content>Na tuhle novinku jsem dostala tip od kamarádky z Anglie a za mě neskutečný efekt. Vlasy mi viditelně drží v objemu a poznám to ještě i večer. Cena trochu vyšší, ale za tyhle věci se dnes prostě vyplatí dát něco navíc</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/regeneracni-objemovy-sprej-k18-astrolift--reparative-volume-spray-118-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>4447</mpn>
+            </mpns>
+            <skus>
+              <sku>4447</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Regenerační objemový sprej K18 AstroLift™ Reparative Volume Spray 118 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/regeneracni-objemovy-sprej-k18-astrolift--reparative-volume-spray-118-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-8618bb64bb22028b</review_id>
+      <reviewer>
+        <name>Jordy</name>
+      </reviewer>
+      <review_timestamp>2024-11-25T12:00:00+01:00</review_timestamp>
+      <content>Vyzkoušel jsem už spoustu přípravků na vlasy a tahle pasta je absolutní TOP!!!  Navíc z tohoto eshopu vždy “čerstvá” a “nevyschlá”, jako se mi to stalo už z jiných eshopu velkých, známých značek… 100% doporučuji</content>
+      <review_url type="group">https://www.lukaslederer.cz/julius-caesar/matujici-pasta/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1078</mpn>
+            </mpns>
+            <skus>
+              <sku>1078</sku>
+            </skus>
+            <brands>
+              <brand>STMNT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Matující pasta na vlasy STMNT Matte Paste 100ml</product_name>
+          <product_url>https://www.lukaslederer.cz/julius-caesar/matujici-pasta/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-552d3be91de7540d</review_id>
+      <reviewer>
+        <name>Kateřina Hanslíková</name>
+      </reviewer>
+      <review_timestamp>2024-08-13T12:00:00+02:00</review_timestamp>
+      <content>Produkt je ZENZační🥰 
+Stačí hrášek a hned krásně pění.
+Má příjemnou vůni a pomáhá mi proti suchým vlasům a už po prvních pár umytí vlasů cítím větší jemnost, která vydrží déle než jeden den.
+
+Kombinuju s kondiconérem n.18 a olejíčkem n.98.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>909</mpn>
+            </mpns>
+            <skus>
+              <sku>909</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Ošetřující hydratační šampon Zenz Shampoo Deep Wood No.07 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4c46880f25b463bc</review_id>
+      <reviewer>
+        <name>Kateřina Hanslíková</name>
+      </reviewer>
+      <review_timestamp>2024-08-13T12:00:00+02:00</review_timestamp>
+      <content>Mohu jen doporučit, kondicionér krásně zjemní vlasy a dodá jim hebkost hned po prvních umytí.
+Jsem maximálně spokojená, a navíc produkt krásně voní😌</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-cactus-no-18/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>927</mpn>
+            </mpns>
+            <skus>
+              <sku>927</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Intenzivní hydratační kondicionér ZENZ Conditioner Cactus No.18 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-cactus-no-18/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6ccf563d8696a291</review_id>
+      <reviewer>
+        <name>Kateřina Hanslíková</name>
+      </reviewer>
+      <review_timestamp>2024-08-13T12:00:00+02:00</review_timestamp>
+      <content>Olejíček za mě plní stoprocentně svou funkci. Používám ho hlavně v kombinaci Zenz produktů jako doplněk při mytí vlasů. Ale funguje parádně i samostatně pro krásný styling vlasů.☺️</content>
+      <review_url type="group">https://www.lukaslederer.cz/plet-a-pokozka/zenz-oil-treatment-healing-sense-no-98/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>972</mpn>
+            </mpns>
+            <skus>
+              <sku>972</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Vlasový a pleťový olej ZENZ Oil Treatment Healing Sense No.98 100 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/plet-a-pokozka/zenz-oil-treatment-healing-sense-no-98/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-d4db71c003e4f149</review_id>
+      <reviewer>
+        <name>Karolína</name>
+      </reviewer>
+      <review_timestamp>2023-06-01T12:00:00+02:00</review_timestamp>
+      <content>Po prvním použití super! Budu zkoušet další produkty od ZENZ  za mě opravdu kvalita.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>903</mpn>
+            </mpns>
+            <skus>
+              <sku>903</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační šampon pro objem ZENZ Shampoo Sweet Sense No.04 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-42cfdb811856a8c7</review_id>
+      <reviewer>
+        <name>Renata</name>
+      </reviewer>
+      <review_timestamp>2023-04-29T12:00:00+02:00</review_timestamp>
+      <content>Tak tenhle produkt mě nadchl! Vůbec jsem od šamponu a kondicionéru (stejné řady) nečekala takový znatelný efekt na jemných vlasech. Vlasy jsou na omak mnohem pevnější a takové hrubší, na efektu objemu to vážně přidá. I když ráno provedu styling s lakem na vlasy, tak druhý den nejsou vlasy vůbec zmaštěné. U mě je tato řada velké překvapení a doporučuji vyzkoušet, pokud máte jemné vlasy a chcete je mít pevnější a objemnější.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>341</mpn>
+            </mpns>
+            <skus>
+              <sku>341</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon na objem Authentic Beauty Concept Amplify Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-909f16e299f86a19</review_id>
+      <reviewer>
+        <name>Gabriela Rossi</name>
+      </reviewer>
+      <review_timestamp>2023-03-25T12:00:00+01:00</review_timestamp>
+      <content>Stačí ho málo stejně jako šamponu a velká sláva</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>365</mpn>
+            </mpns>
+            <skus>
+              <sku>365</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační kondicionér Authentic Beauty Concept Hydrate Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-bf6213dbfc708aff</review_id>
+      <reviewer>
+        <name>Gabriela Rossi</name>
+      </reviewer>
+      <review_timestamp>2023-03-25T12:00:00+01:00</review_timestamp>
+      <content>Je to nejlepší čisticí šampon, vlasy jsou lehké, krásně voní.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/hloubkove-cistici-sampon-deep-cleansing-shampoo-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>392</mpn>
+            </mpns>
+            <skus>
+              <sku>392</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hloubkově čistící šampon Authentic Beauty Concept  Deep Cleansing Shampoo 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/hloubkove-cistici-sampon-deep-cleansing-shampoo-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5bc12d18ac7a8b3c</review_id>
+      <reviewer>
+        <name>Michaela</name>
+      </reviewer>
+      <review_timestamp>2023-03-16T12:00:00+01:00</review_timestamp>
+      <content>Nejlepší šampón.  Napravil mi poškozené vlasy po zesvětlení. A úžasně voní.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-shampoo-rhassoul-no-16/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>921</mpn>
+            </mpns>
+            <skus>
+              <sku>921</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Vyživující jílový šampon ZENZ Treatment Shampoo Rhassoul No.16 230 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-shampoo-rhassoul-no-16/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-f6f361202dc39230</review_id>
+      <reviewer>
+        <name>Nikola</name>
+      </reviewer>
+      <review_timestamp>2023-03-07T12:00:00+01:00</review_timestamp>
+      <content>Šampón používám již od prosince, pokožka se "hýbe", je skvěle umytá. Začaly mi tak i růst nové vlásky.</content>
+      <review_url type="group">https://www.lukaslederer.cz/sampony/tea-tree-special-shampoo-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>009531115740</gtin>
+            </gtins>
+            <mpns>
+              <mpn>201113</mpn>
+            </mpns>
+            <skus>
+              <sku>201113</sku>
+            </skus>
+            <brands>
+              <brand>Paul Mitchell® Tea Tree</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampón na vlasy -  Paul Mitchell Tea Tree 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/sampony/tea-tree-special-shampoo-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-bfb3dc54b2942b94</review_id>
+      <reviewer>
+        <name>Martina Sluková</name>
+      </reviewer>
+      <review_timestamp>2023-01-19T12:00:00+01:00</review_timestamp>
+      <content>V současné době je to můj nejoblíbenější produkt na vlnité vlasy. Krásná struktura ,  velký objem a vydrží až do dalšího mytí. Nanáším do mokrých vlasů a foukám s difusérem. Poprvé jsem to přehnala s množstvím a vlasy byly sice nádherné, ale na omak nepříjemné. Postupně množství ubírám, chce to zkoušet :) Naposledy jsem přidala i pěnu a gel, ale gel příště vypustím a pěny dám méně. Trochu lituji, že na internetu není k produktům ZENZ více referencí a návodů.</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>960</mpn>
+            </mpns>
+            <skus>
+              <sku>960</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Stylingová pasta ZENZ Styling Paste Pure No.06 130 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-d173d08ed1932096</review_id>
+      <reviewer>
+        <name>Martina Sluková</name>
+      </reviewer>
+      <review_timestamp>2023-01-19T12:00:00+01:00</review_timestamp>
+      <content>Absolutní spokojenost, používám na suché vlasy nahoře ke kořínkům. Pudr vlasy nadzvedne a zafixuje na dlouhou dobu. Už žádný splih.</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-2/zenz-copenhagen-hair-powder-pure-no-89/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>963</mpn>
+            </mpns>
+            <skus>
+              <sku>963</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Pudr pro objem ZENZ volume hair  powder pure NO.89 10 g</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-2/zenz-copenhagen-hair-powder-pure-no-89/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-96a03c19c891b5f2</review_id>
+      <reviewer>
+        <name>Zita</name>
+      </reviewer>
+      <review_timestamp>2023-01-18T12:00:00+01:00</review_timestamp>
+      <content>S touto značkou jsem maximálně spokojená, používám už 2 roky a kvalita vlasů se velmi zlepšila.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>909</mpn>
+            </mpns>
+            <skus>
+              <sku>909</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Ošetřující hydratační šampon Zenz Shampoo Deep Wood No.07 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a70daacc2b489033</review_id>
+      <reviewer>
+        <name>MichaelaP</name>
+      </reviewer>
+      <review_timestamp>2023-01-15T12:00:00+01:00</review_timestamp>
+      <content>Ja jsem ze samponu trochu zklamana. Cekala jsem, ze pokozku dukladne vycisti ale na druhy den uz se mi vlasy zacinaji mastit a po poskrbkani na hlave mi za nehtama zustava maz..jak jsem s maskou k18 spokojena, tak tento drahy sampon je pro me bohuzel zklamanim</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/peptide-prep--detox-shampoo/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1342</mpn>
+            </mpns>
+            <skus>
+              <sku>1342</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hloubkově čisticí šampon K18 PEPTIDE PREP™  250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/peptide-prep--detox-shampoo/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a2e4de9b34a67dae</review_id>
+      <reviewer>
+        <name>Nikolka</name>
+      </reviewer>
+      <review_timestamp>2022-12-13T12:00:00+01:00</review_timestamp>
+      <content>Výborně rozčesává</content>
+      <review_url type="group">https://www.lukaslederer.cz/kondicionery/tea-tree-special-conditioner-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>009531115795</gtin>
+            </gtins>
+            <mpns>
+              <mpn>201213</mpn>
+            </mpns>
+            <skus>
+              <sku>201213</sku>
+            </skus>
+            <brands>
+              <brand>Paul Mitchell® Tea Tree</brand>
+            </brands>
+          </product_ids>
+          <product_name>Kondicionér na tělo i vlasy - Paul Mitchell Tea Tree</product_name>
+          <product_url>https://www.lukaslederer.cz/kondicionery/tea-tree-special-conditioner-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-e16643a095f3d07e</review_id>
+      <reviewer>
+        <name>Zdenka Barth</name>
+      </reviewer>
+      <review_timestamp>2022-12-06T12:00:00+01:00</review_timestamp>
+      <content>vlasy jsou po nem super , nejlepsi znacka jakou jsem kdy zkusila, doporucuji</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>903</mpn>
+            </mpns>
+            <skus>
+              <sku>903</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační šampon pro objem ZENZ Shampoo Sweet Sense No.04 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-f43c9525e39421b3</review_id>
+      <reviewer>
+        <name>Zdenka Barth</name>
+      </reviewer>
+      <review_timestamp>2022-12-06T12:00:00+01:00</review_timestamp>
+      <content>Super doporucuji</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-cactus-no-17/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>924</mpn>
+            </mpns>
+            <skus>
+              <sku>924</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Intenzivní hydratační šampon ZENZ Shampoo Cactus No.17 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-cactus-no-17/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-20c87715bf63facf</review_id>
+      <reviewer>
+        <name>Lucie Rejzková</name>
+      </reviewer>
+      <review_timestamp>2022-12-02T12:00:00+01:00</review_timestamp>
+      <content>s maskou K18 funguje opravdu skvěle, přijde mi šetrnější (ale také dražší) než malibu c un-do-goo.</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/peptide-prep--detox-shampoo/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1342</mpn>
+            </mpns>
+            <skus>
+              <sku>1342</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hloubkově čisticí šampon K18 PEPTIDE PREP™  250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/peptide-prep--detox-shampoo/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-afef741d20116758</review_id>
+      <reviewer>
+        <name>Nikol</name>
+      </reviewer>
+      <review_timestamp>2022-11-26T12:00:00+01:00</review_timestamp>
+      <content>Velmi příjemný kondicionér, vlasy zůstávají hebké.</content>
+      <review_url type="group">https://www.lukaslederer.cz/kondicionery/tea-tree-special-conditioner-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>009531115795</gtin>
+            </gtins>
+            <mpns>
+              <mpn>201213</mpn>
+            </mpns>
+            <skus>
+              <sku>201213</sku>
+            </skus>
+            <brands>
+              <brand>Paul Mitchell® Tea Tree</brand>
+            </brands>
+          </product_ids>
+          <product_name>Kondicionér na tělo i vlasy - Paul Mitchell Tea Tree</product_name>
+          <product_url>https://www.lukaslederer.cz/kondicionery/tea-tree-special-conditioner-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-e7e2d0a7b3ba6d26</review_id>
+      <reviewer>
+        <name>Nikol</name>
+      </reviewer>
+      <review_timestamp>2022-11-26T12:00:00+01:00</review_timestamp>
+      <content>Svěží šampón, výborně myje. Jsem spokojená</content>
+      <review_url type="group">https://www.lukaslederer.cz/sampony/tea-tree-special-shampoo-300-ml/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <gtins>
+              <gtin>009531115740</gtin>
+            </gtins>
+            <mpns>
+              <mpn>201113</mpn>
+            </mpns>
+            <skus>
+              <sku>201113</sku>
+            </skus>
+            <brands>
+              <brand>Paul Mitchell® Tea Tree</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampón na vlasy -  Paul Mitchell Tea Tree 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/sampony/tea-tree-special-shampoo-300-ml/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-154d43f6c625a3e4</review_id>
+      <reviewer>
+        <name>Sabina</name>
+      </reviewer>
+      <review_timestamp>2022-11-25T12:00:00+01:00</review_timestamp>
+      <content>Krásně voní, jsem s produktem moc spokojená.</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>365</mpn>
+            </mpns>
+            <skus>
+              <sku>365</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační kondicionér Authentic Beauty Concept Hydrate Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-c744cf26f0eea3d9</review_id>
+      <reviewer>
+        <name>Iva</name>
+      </reviewer>
+      <review_timestamp>2022-11-23T12:00:00+01:00</review_timestamp>
+      <content>Tento šampon kupuji již po několikáté. Ideální na každodenní mytí a naprosto miluji jeho vůni!</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--sampon-glow-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>320</mpn>
+            </mpns>
+            <skus>
+              <sku>320</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Rozjasňující šampon Authentic Beauty Concept Glow Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--sampon-glow-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5e010addd89d6a4b</review_id>
+      <reviewer>
+        <name>Jitka</name>
+      </reviewer>
+      <review_timestamp>2022-11-20T12:00:00+01:00</review_timestamp>
+      <content>Oživí účes. Líbí se mi, že složení je bez silikonů a parabenů.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/suchy-sampon-dry-shampoo-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>413</mpn>
+            </mpns>
+            <skus>
+              <sku>413</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Suchý šampon Authentic Beauty Concept Dry Shampoo 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/suchy-sampon-dry-shampoo-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4d1b3062f0fb0fd5</review_id>
+      <reviewer>
+        <name>Lenka Paráková</name>
+      </reviewer>
+      <review_timestamp>2022-11-10T12:00:00+01:00</review_timestamp>
+      <content>Krásně voní a vlasy po něm dobře drží. Určitě doporučuji!</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/silny-sprej-na-vlasy/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>422</mpn>
+            </mpns>
+            <skus>
+              <sku>422</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Silný sprej na vlasy Authentic Beauty Concept Strong Hold Hairspray 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/silny-sprej-na-vlasy/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-e54815e557a7d080</review_id>
+      <reviewer>
+        <name>Lenka Paráková</name>
+      </reviewer>
+      <review_timestamp>2022-11-10T12:00:00+01:00</review_timestamp>
+      <content>Naprostá spokojenost. Doporučuji!</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-deep-wood-no-08/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>912</mpn>
+            </mpns>
+            <skus>
+              <sku>912</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Ošetřující hydratační kondicionér ZENZ Conditioner Deep Wood No.08 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-deep-wood-no-08/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6caca4c41edf0d3a</review_id>
+      <reviewer>
+        <name>G</name>
+      </reviewer>
+      <review_timestamp>2022-11-09T12:00:00+01:00</review_timestamp>
+      <content>Skvělý kondicioné, objednavam minimálně po 6.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--kondicioner-glow-conditioner-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>326</mpn>
+            </mpns>
+            <skus>
+              <sku>326</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Rozjasňující kondicionér Authentic Beauty Concept Glow Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/rozjasnujici--kondicioner-glow-conditioner-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6668a77dfbb151a3</review_id>
+      <reviewer>
+        <name>Adéla</name>
+      </reviewer>
+      <review_timestamp>2022-11-09T12:00:00+01:00</review_timestamp>
+      <content>Naprostá spokojenost. Vlasy mám přirozeně opravdu EXTRA suché... Maska vlasy zjemní a opravdu super vyživí, jsem hodně spokojená.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-pure-no-03/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>900</mpn>
+            </mpns>
+            <skus>
+              <sku>900</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Opravná a vyživující maska na vlasy ZENZ Treatment Pure No.03 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-pure-no-03/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-eda4095cfde15d0c</review_id>
+      <reviewer>
+        <name>Alex Ptackova</name>
+      </reviewer>
+      <review_timestamp>2022-11-08T12:00:00+01:00</review_timestamp>
+      <content>Jsem moc spokojena. Doporucuji.</content>
+      <review_url type="group">https://www.lukaslederer.cz/pro-vsechny-typy-vlasu/lehky-krem-na-ruce-a-vlasy-hand-hair-light-cream/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>861</mpn>
+            </mpns>
+            <skus>
+              <sku>861</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Lehký krém na ruce a vlasy Authentic Beauty Concept Hand &amp; Hair Light Cream 75 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/pro-vsechny-typy-vlasu/lehky-krem-na-ruce-a-vlasy-hand-hair-light-cream/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-dc7262c53cbdfc31</review_id>
+      <reviewer>
+        <name>Jana Nečasová</name>
+      </reviewer>
+      <review_timestamp>2022-11-05T12:00:00+01:00</review_timestamp>
+      <content>Šampon jsem již v minulosti měla a nemůžu si celou řadu od Zenz vynachválit. Stačí opravdu trochu při mytí a vydrží vám na dlouhou dobu.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>909</mpn>
+            </mpns>
+            <skus>
+              <sku>909</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Ošetřující hydratační šampon Zenz Shampoo Deep Wood No.07 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-3f1de54b8c5d0bc4</review_id>
+      <reviewer>
+        <name>Filipová Vladimíra</name>
+      </reviewer>
+      <review_timestamp>2022-11-01T12:00:00+01:00</review_timestamp>
+      <content>Naprostá spokojenost</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>365</mpn>
+            </mpns>
+            <skus>
+              <sku>365</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační kondicionér Authentic Beauty Concept Hydrate Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-kondicioner-hydrate-conditioner/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-ae56570f18ffece0</review_id>
+      <reviewer>
+        <name>Hana Tomešová</name>
+      </reviewer>
+      <review_timestamp>2022-11-01T12:00:00+01:00</review_timestamp>
+      <content>skvělý výrobek, pomohl mi se suchými místy a s lupy na hlavě</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-pure-no-02/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>897</mpn>
+            </mpns>
+            <skus>
+              <sku>897</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šetrný kondicionér bez parfemace ZENZ Conditioner Pure No.02 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-conditioner-pure-no-02/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-25439074bf29eef8</review_id>
+      <reviewer>
+        <name>Martina Chržová</name>
+      </reviewer>
+      <review_timestamp>2022-10-14T12:00:00+02:00</review_timestamp>
+      <content>Krásná vůně a postačí 2x stříknout, vyfoukat a jít :-) Za mě spokojenost a určitě doporučuji  :-)</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sprejovy-kondicioner-amplify-spray-conditioner-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>350</mpn>
+            </mpns>
+            <skus>
+              <sku>350</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Objemový kondicionér ve spreji Authentic Beauty Concept Amplify Spray Conditioner 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sprejovy-kondicioner-amplify-spray-conditioner-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-04b88989323e50c2</review_id>
+      <reviewer>
+        <name>Martina Chržová</name>
+      </reviewer>
+      <review_timestamp>2022-10-14T12:00:00+02:00</review_timestamp>
+      <content>Naprostá spokojenost. Pasta nelepí a hlavně nemastí. Dala jsem na doporučení kadeřnice  a za mě spokojenost. Určitě koupím příště opět :-)</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/piskova-voskova-pasta-gritty-wax-paste-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>407</mpn>
+            </mpns>
+            <skus>
+              <sku>407</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Písková vosková pasta Authentic Beauty Concept Gritty Wax Paste 85 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/piskova-voskova-pasta-gritty-wax-paste-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-7b92d5f98b6554f5</review_id>
+      <reviewer>
+        <name>Ivana</name>
+      </reviewer>
+      <review_timestamp>2022-10-12T12:00:00+02:00</review_timestamp>
+      <content>Všechno v naprostém pořádku</content>
+      <review_url type="group">https://www.lukaslederer.cz/julius-caesar/matujici-pasta/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1078</mpn>
+            </mpns>
+            <skus>
+              <sku>1078</sku>
+            </skus>
+            <brands>
+              <brand>STMNT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Matující pasta na vlasy STMNT Matte Paste 100ml</product_name>
+          <product_url>https://www.lukaslederer.cz/julius-caesar/matujici-pasta/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a3e6cae477f78c1e</review_id>
+      <reviewer>
+        <name>Jaroslava Knotková</name>
+      </reviewer>
+      <review_timestamp>2022-10-07T12:00:00+02:00</review_timestamp>
+      <content>Výborný šetrný šampon na citlivou vlasovou pokožku. Vhodný i na kudrnaté vlasy.</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-pure-no-01/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>894</mpn>
+            </mpns>
+            <skus>
+              <sku>894</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šetrný šampon bez parfemace ZENZ Shampoo Pure No.01 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-shampoo-pure-no-01/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-d4efb2921938e8f1</review_id>
+      <reviewer>
+        <name>Jaroslava Knotková</name>
+      </reviewer>
+      <review_timestamp>2022-10-07T12:00:00+02:00</review_timestamp>
+      <content>Nezatěžuje vlasy, snadná aplikace. Doporučuji.</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>960</mpn>
+            </mpns>
+            <skus>
+              <sku>960</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Stylingová pasta ZENZ Styling Paste Pure No.06 130 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-872642e53c4eed9d</review_id>
+      <reviewer>
+        <name>Martina</name>
+      </reviewer>
+      <review_timestamp>2022-09-30T12:00:00+02:00</review_timestamp>
+      <content>Zatím jsem ještě nepoužila nemůžu tedy hodnotit ale s bezoplachovou maskou jsem maximálně spokojena.</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-peptide-prep-cistici-sampon-pro-kazdodenni-myti/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1345</mpn>
+            </mpns>
+            <skus>
+              <sku>1345</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Čistící šampon pro každodenní mytí K18  DAMAGE SHIELD 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-peptide-prep-cistici-sampon-pro-kazdodenni-myti/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-6d7a50775f838b9c</review_id>
+      <reviewer>
+        <name>Andrea Šabatová</name>
+      </reviewer>
+      <review_timestamp>2022-09-21T12:00:00+02:00</review_timestamp>
+      <content>Děkuji za rychlé zpracování moji objednávky
+A komunikaci se zakazníkem:)</content>
+      <review_url type="group">https://www.lukaslederer.cz/hot-tools/hot-tools-limited-edition-black-gold-volumiser-foukaci-kartac-pro-objem/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>1315</mpn>
+            </mpns>
+            <skus>
+              <sku>1315</sku>
+            </skus>
+            <brands>
+              <brand>Hot Tools</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hot Tools Volumiser foukací kartáč pro objem</product_name>
+          <product_url>https://www.lukaslederer.cz/hot-tools/hot-tools-limited-edition-black-gold-volumiser-foukaci-kartac-pro-objem/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-406da49a0f9dfbd4</review_id>
+      <reviewer>
+        <name>Ivana</name>
+      </reviewer>
+      <review_timestamp>2022-09-20T12:00:00+02:00</review_timestamp>
+      <content>Super</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>831</mpn>
+            </mpns>
+            <skus>
+              <sku>831</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová regenerační maska K18 hair molecular repair  50 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-15065e7460eaa9a9</review_id>
+      <reviewer>
+        <name>Lucie</name>
+      </reviewer>
+      <review_timestamp>2022-09-05T12:00:00+02:00</review_timestamp>
+      <content>Vlasy po použití masky jsou nádherně lesklé, jemné a vyživené. Doporučuji</content>
+      <review_url type="group">https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-pure-no-03/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>900</mpn>
+            </mpns>
+            <skus>
+              <sku>900</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Opravná a vyživující maska na vlasy ZENZ Treatment Pure No.03 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/vlasova-pece-2/zenz-treatment-pure-no-03/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-0d46a158c68dcb8a</review_id>
+      <reviewer>
+        <name>Markéta Kryšková</name>
+      </reviewer>
+      <review_timestamp>2022-09-05T12:00:00+02:00</review_timestamp>
+      <content>Doporučuji!</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-2/zenz-salt-spray-water-pure-no-14-medium-hold/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>954</mpn>
+            </mpns>
+            <skus>
+              <sku>954</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Texturizační sprej bez parfemace ZENZ Salt Spray Water Pure No.14 Medium Hold 200 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-2/zenz-salt-spray-water-pure-no-14-medium-hold/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-ba64f122c5dd2c11</review_id>
+      <reviewer>
+        <name>Markéta Kryšková</name>
+      </reviewer>
+      <review_timestamp>2022-09-05T12:00:00+02:00</review_timestamp>
+      <content>Doporučuji!</content>
+      <review_url type="group">https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>960</mpn>
+            </mpns>
+            <skus>
+              <sku>960</sku>
+            </skus>
+            <brands>
+              <brand>ZENZ</brand>
+            </brands>
+          </product_ids>
+          <product_name>Stylingová pasta ZENZ Styling Paste Pure No.06 130 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/styling-2/zenz-styling-paste-pure-no-06/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4d082e70a77057ec</review_id>
+      <reviewer>
+        <name>Monika G.</name>
+      </reviewer>
+      <review_timestamp>2021-08-27T12:00:00+02:00</review_timestamp>
+      <content>Já jsem z toho nadšená, nikdy jsem neměla tak super vlasy. Za mě TOP produkt v poslední  době. Nejrychlejší údržba na moje vysušené vlasy. Akorát se musí vyzkoušet dávka, která je potřeba vlasům dodat. A nedávat k hlavě, protože je mám  do druhého dne mastné. Takže tak 10cm od pokožky hlavy. Takže super, bez tohoto produktu už  nebudu. MUST HAVE!!! Moje vlasy nechcou nic jiného.</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>831</mpn>
+            </mpns>
+            <skus>
+              <sku>831</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová regenerační maska K18 hair molecular repair  50 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-4a02701bcdea1625</review_id>
+      <reviewer>
+        <name>Lenka P.</name>
+      </reviewer>
+      <review_timestamp>2021-08-17T12:00:00+02:00</review_timestamp>
+      <content>Ahoj, za mě teda velmi dobrá maska, měla jsem taky jen vzoreček, u toho už jsem poznala rozdíl a pak jsem si koupila velkou. Dneska už jsem ji na vlasy použila asi 6x celkově a musím říct, že jsem nadšená. Měla jsem je úplně zničené od kadeřnice zesvětlováním. Nový kadeřník mě varoval, že to už je jako guma a že to nevidí nadějně, že by vlasy na hlavě vydržely, ale vyzkoušeli jsme a vlasy drží a jsou i pevnější a pružnější. Takže super</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>831</mpn>
+            </mpns>
+            <skus>
+              <sku>831</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová regenerační maska K18 hair molecular repair  50 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a06ab7b031e18092</review_id>
+      <reviewer>
+        <name>Iveta</name>
+      </reviewer>
+      <review_timestamp>2021-08-07T12:00:00+02:00</review_timestamp>
+      <content>První péče, která mi opravdu pomohla na suché, lámavé vlasy s roztřepenými konečky. Maska je prostě skvělá, už po druhé aplikaci byl znát rozdíl v kvalitě vlasů - mám jemné vlnité vlasy, v délce lehce zesvětlené - a po 5 aplikaci, jako by většina poškození byla pryč. Vlasy mám středně dlouhé, tudíž mi úplně stačí 2 zmáčknutí a pořad vystačí dost na udržovací kúru (každé 3-4 umytí).</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>831</mpn>
+            </mpns>
+            <skus>
+              <sku>831</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová regenerační maska K18 hair molecular repair  50 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-d41992f6c95eb8b7</review_id>
+      <reviewer>
+        <name>Marta</name>
+      </reviewer>
+      <review_timestamp>2021-07-07T12:00:00+02:00</review_timestamp>
+      <content>Odrazovala me chvíli cena produktu. Jelikož jsem ale neměla uz žádnou masku na vlasy a v létě mám  hodně potřebu vlasům masku dopřát,  pořídila jsem si jí.  Po 4. aplikaci jsem maximálně spokojená.  Mam vlnité vlasy, barvené , konce zesvětlené. Obzvlášť v létě  bohužel jak sláma, patrno hlavně po délce vlasů.  Po této masce se krásně vyhladily, bez krepateni. Nepoužívám žádný stylingovy přípravek a vlasy drží perfektně tvar. Používám pouze šampon a tuto masku. Balení je malé,  ale na moje dlouhé vlasy staci 2 zmáčknutí.  Uvidíme, jak dlouho  celé  balení  vydrží.</content>
+      <review_url type="group">https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>831</mpn>
+            </mpns>
+            <skus>
+              <sku>831</sku>
+            </skus>
+            <brands>
+              <brand>K18</brand>
+            </brands>
+          </product_ids>
+          <product_name>Bezoplachová regenerační maska K18 hair molecular repair  50 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/k18-2/k18-hair-molecular-repair-leave-in-mask/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-fa4fc02f43f931dd</review_id>
+      <reviewer>
+        <name>Jitka</name>
+      </reviewer>
+      <review_timestamp>2021-06-03T12:00:00+02:00</review_timestamp>
+      <content>S pudrem jsem velmi spokojená, holky doporučuju.J</content>
+      <review_url type="group">https://www.lukaslederer.cz/embrace-styling/nude-pudrovy-sprej--nude-powder-spray/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>467</mpn>
+            </mpns>
+            <skus>
+              <sku>467</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Nude pudrový sprej Authentic Beauty Concept Nude Powder Spray 15 g</product_name>
+          <product_url>https://www.lukaslederer.cz/embrace-styling/nude-pudrovy-sprej--nude-powder-spray/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-54b42ca4f7703810</review_id>
+      <reviewer>
+        <name>Lenka F</name>
+      </reviewer>
+      <review_timestamp>2021-06-02T12:00:00+02:00</review_timestamp>
+      <content>Jeden z nejlepších šampónů které sem vyzkoušela. Krásně voní a vlasům dodá hydratovaný a svěží pocit. Také děkuji za fantastickou zákaznickou podporu slečně Mirce! :-)</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>356</mpn>
+            </mpns>
+            <skus>
+              <sku>356</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační šampon Authentic Beauty Concept Hydrate Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-3c2abba1e077275b</review_id>
+      <reviewer>
+        <name>Lenka Šiftová</name>
+      </reviewer>
+      <review_timestamp>2021-04-09T12:00:00+02:00</review_timestamp>
+      <content>Spray na vlasy je úžasný, krásně podrží vlny bez utvrdnutí povrchu vlasu, vlasy dále zůstávající přírodně volné a vypadají zdravě. A má navíc bonus jemně pudrové vůně, která okouzlí čistotou a pocitem luxusu.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/elasticky-sprej-na-vlasy-working-hairspray-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>419</mpn>
+            </mpns>
+            <skus>
+              <sku>419</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Elastický stylingový sprej na vlasy Authentic Beauty Concept Working Hairspray 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/elasticky-sprej-na-vlasy-working-hairspray-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-9826e7016d39b3e0</review_id>
+      <reviewer>
+        <name>Andrea V.</name>
+      </reviewer>
+      <review_timestamp>2020-11-22T12:00:00+01:00</review_timestamp>
+      <content>Skvělý šampon, používám tak jednou týdně na hloubkové čištění vlnitých vlasů od stylingových produktů a vlasy jsou po něm hezky hydratované, hladké a navíc podporuje vlnění, takže za mě určitě doporučuji! :-)</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>356</mpn>
+            </mpns>
+            <skus>
+              <sku>356</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační šampon Authentic Beauty Concept Hydrate Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-5ef7b41ce25a4786</review_id>
+      <reviewer>
+        <name>Renata F.</name>
+      </reviewer>
+      <review_timestamp>2020-11-22T12:00:00+01:00</review_timestamp>
+      <content>hydratační mléko dávám hned do mokrých vlasů, podpoří vlny aji během dne. Hezky to voní a vlasy jsou příjemné na dotek. Vlny po něm drží.</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-mleko-hydrate-lotion-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>374</mpn>
+            </mpns>
+            <skus>
+              <sku>374</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační mléko Authentic Beauty Concept Hydrate Lotion 150 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-mleko-hydrate-lotion-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a607884998a2838c</review_id>
+      <reviewer>
+        <name>Ivana</name>
+      </reviewer>
+      <review_timestamp>2020-11-22T12:00:00+01:00</review_timestamp>
+      <content>Snad nejlepsi sprej na vlasy, co jsem kdy zkusila. Pouzivam hlavne na ucesy a taky na kazdodenni noseni, kdyz mi nekde poletuji vlasy. A to vzdycky skvele drzi. Taky hezky voni, vzdycky se me nekdo pta, cim to vonim :-)</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/silny-sprej-na-vlasy/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>422</mpn>
+            </mpns>
+            <skus>
+              <sku>422</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Silný sprej na vlasy Authentic Beauty Concept Strong Hold Hairspray 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/silny-sprej-na-vlasy/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-a2c593dbe52c6419</review_id>
+      <reviewer>
+        <name>Světlana</name>
+      </reviewer>
+      <review_timestamp>2020-11-20T12:00:00+01:00</review_timestamp>
+      <content>Spokojenost největší!</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>341</mpn>
+            </mpns>
+            <skus>
+              <sku>341</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon na objem Authentic Beauty Concept Amplify Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-60f1a8ea0b588577</review_id>
+      <reviewer>
+        <name>Petra</name>
+      </reviewer>
+      <review_timestamp>2020-11-19T12:00:00+01:00</review_timestamp>
+      <content>Celý život bojuji s jemnými vlasy. Konečně produkt, který je opravdu posílí a dodá objem. Používám jej již druhým rokem a jsem velice spokojená. Vřele doporučuji.</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>341</mpn>
+            </mpns>
+            <skus>
+              <sku>341</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon na objem Authentic Beauty Concept Amplify Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-94a3b64f5da320e5</review_id>
+      <reviewer>
+        <name>Ivča</name>
+      </reviewer>
+      <review_timestamp>2020-11-04T12:00:00+01:00</review_timestamp>
+      <content>S tímto produktem jsem nadmíru spokojená.Mám dlouhé vlasy, které se mi kolem obličeje mastily a myla jsem téměř každý den.Používám nějakou dobu suchý šampón ihned po vyfoukání a každý den na osvěžení a vlasy jsou super, vydrží až 4 dny.Ivča</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/suchy-sampon-dry-shampoo-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>413</mpn>
+            </mpns>
+            <skus>
+              <sku>413</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Suchý šampon Authentic Beauty Concept Dry Shampoo 250 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/suchy-sampon-dry-shampoo-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-3ce6d9e2868c5652</review_id>
+      <reviewer>
+        <name>eva</name>
+      </reviewer>
+      <review_timestamp>2020-10-29T12:00:00+01:00</review_timestamp>
+      <content>S tímto šampónem jsem moc spokojená. Musím si umývat vlasy denně,  a teď myju jednou za dva dny. u jiných ten efekt vydržel tak akorát pár hodin. a dopis v balíčku už jsem teda taky dlouho neviděla. Takže moc hezké a  spokojenost. Objednávám zase. E</content>
+      <review_url type="group">https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>341</mpn>
+            </mpns>
+            <skus>
+              <sku>341</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Šampon na objem Authentic Beauty Concept Amplify Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/authentic-beauty-concept/objemovy-sampon-amplify-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
+      <review_id>ll-1072096aab09a7f8</review_id>
+      <reviewer>
+        <name>Pety</name>
+      </reviewer>
+      <review_timestamp>2020-06-30T12:00:00+02:00</review_timestamp>
+      <content>Za mě jednička s hvězdičkou, vlasy se mi samy vlní a trochu se mi zdá, že to šampon s kodicionérem ještě podporuje. díky</content>
+      <review_url type="group">https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <mpns>
+              <mpn>356</mpn>
+            </mpns>
+            <skus>
+              <sku>356</sku>
+            </skus>
+            <brands>
+              <brand>AUTHENTIC BEAUTY CONCEPT</brand>
+            </brands>
+          </product_ids>
+          <product_name>Hydratační šampon Authentic Beauty Concept Hydrate Cleanser 300 ml</product_name>
+          <product_url>https://www.lukaslederer.cz/hydrate-pro-suche-vlasy-2/hydratacni-sampon-hydrate-cleanser-/</product_url>
+        </product>
+      </products>
+    </review>
+  </reviews>
+</feed>

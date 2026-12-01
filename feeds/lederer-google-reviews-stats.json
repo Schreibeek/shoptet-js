@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-01T21:54:10+01:00",
+  "errors": [],
+  "products_shoptet": 340,
+  "products_mergado": 340,
+  "product_pages": 331,
+  "pages_failed": 0,
+  "pages_with_reviews": 53,
+  "reviews": 100,
+  "reviews_with_gtin": 12,
+  "reviews_with_brand": 100,
+  "skipped_no_text": 0,
+  "skipped_no_date_or_rating": 0,
+  "previous_reviews": 0,
+  "xsd_validation": "OK",
+  "result": "AKTUALIZOVÁNO"
+}
