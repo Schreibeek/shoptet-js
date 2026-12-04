@@ -1636,4 +1636,116 @@ document.addEventListener("DOMContentLoaded", function() {
     var t = 0;
     new MutationObserver(function () { clearTimeout(t); t = setTimeout(ratings, 60); }).observe(d.body, { childList: true, subtree: true });
   });
+
+
+  // Uvítací sleva 10 % (4. 12. 2026): LeadHub pop-up „Bublina: sleva 10 % na první nákup“ vykresluje teaser
+  // (.LEAD_GENERATION) a okno s formulářem přímo do stránky s generovanými třídami. Dáme jim třídy ll-lh*, vzhled podle
+  // návrhu je v lederer.css. Teaser LeadHub ukazuje jen neznámým návštěvníkům mimo kroky objednávky. Křížek u teaseru
+  // bublinu nezavře, jen ji zmenší na kolečko s dárkem (pamatuje si to localStorage), sleva tak zůstane po ruce.
+  // Zavřené okno se vrací rovnou jako kolečko. Patička: dokud je teaser na stránce, newsletter slibuje slevu a e-mail
+  // pošle přes formulář LeadHubu, takže kód přijde stejně jako z bubliny.
+  var LH_MINI = 'llLhMini';
+  function lhMini(v) {
+    try {
+      if (v === undefined) return localStorage.getItem(LH_MINI) === '1';
+      localStorage.setItem(LH_MINI, '1');
+    } catch (e) {}
+    return false;
+  }
+  function lhInput() { return d.querySelector('body > div > div > input[placeholder="Váš e-mail"]'); }
+  function welcomeBubble() {
+    var host = null, busy = false;
+    var tag = function () {
+      if (busy) return;
+      busy = true;
+      var t = d.querySelector('body > div > .LEAD_GENERATION'), inp = lhInput(), p = inp && inp.parentElement;
+      var el = t || p;
+      if (el) { host = el.parentElement; host.classList.add('ll-lh-host'); }
+      if (t && !t.classList.contains('ll-lh--teaser')) {
+        t.classList.add('ll-lh', 'll-lh--teaser');
+        if (t.children[0]) t.children[0].classList.add('ll-lh__open');
+        if (t.children[1]) { t.children[1].classList.add('ll-lh__close'); t.children[1].setAttribute('role', 'button'); t.children[1].setAttribute('aria-label', 'Zmenšit'); }
+      }
+      if (t) t.classList.toggle('ll-lh--mini', lhMini());
+      if (p && !p.classList.contains('ll-lh--panel')) p.classList.add('ll-lh', 'll-lh--panel');
+      var open = false;
+      if (host) Array.prototype.forEach.call(host.children, function (c) {
+        if (c === t) return;
+        open = true;
+        if (c !== p && !c.classList.contains('ll-lh--done')) c.classList.add('ll-lh', 'll-lh--panel', 'll-lh--done');
+      });
+      d.body.classList.toggle('ll-lh-open', open);
+      busy = false;
+    };
+    // Křížek u teaseru: místo zavření (LeadHub by bublinu schoval na 3 dny) jen zmenšit na kolečko
+    d.addEventListener('click', function (e) {
+      var c = e.target.closest && e.target.closest('.ll-lh--teaser .ll-lh__close');
+      if (c) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        lhMini(true);
+        c.parentNode.classList.add('ll-lh--mini');
+        return;
+      }
+      var x = e.target.closest && e.target.closest('.ll-lh--panel > span:first-child');
+      if (x && !x.parentNode.classList.contains('ll-lh--done')) lhMini(true);
+    }, true);
+    tag();
+    if (window.MutationObserver) new MutationObserver(tag).observe(d.body, { childList: true, subtree: true });
+  }
+  onReady(welcomeBubble);
+  // Patička: newsletter se slevou jen pro návštěvníky, kterým LeadHub ukazuje bublinu (neznámí); ostatním zůstává
+  // obyčejný formulář Shoptetu. E-mail se vyplní do okna LeadHubu a odešle se jeho tlačítkem.
+  function lhSend(email, done) {
+    var tries = 0;
+    var fill = function () {
+      var inp = lhInput(), btn = inp && inp.parentElement.querySelector('button');
+      if (!btn) return false;
+      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(inp, email);
+      inp.dispatchEvent(new Event('input', { bubbles: true }));
+      inp.dispatchEvent(new Event('change', { bubbles: true }));
+      setTimeout(function () { btn.click(); done(true); }, 60);
+      return true;
+    };
+    if (fill()) return;
+    var open = d.querySelector('.ll-lh--teaser .ll-lh__open');
+    if (!open) return done(false);
+    open.click();
+    var iv = setInterval(function () {
+      if (fill()) clearInterval(iv);
+      else if (++tries > 40) { clearInterval(iv); done(false); }
+    }, 50);
+  }
+  function welcomeFooter() {
+    var box = d.querySelector('#footer .custom-footer__newsletter'), form = box && box.querySelector('form');
+    if (!form) return;
+    var orig = null;
+    var sync = function () {
+      var on = !!d.querySelector('.ll-lh--teaser, .ll-lh--panel:not(.ll-lh--done)');
+      if (on === box.classList.contains('ll-lh-footer')) return;
+      var h = box.querySelector('.pageElement__heading span'), p = box.querySelector('.accordion__content > p'), b = form.querySelector('button[type="submit"]');
+      if (!orig) orig = { h: h && h.textContent, p: p && p.textContent, b: b && b.textContent };
+      box.classList.toggle('ll-lh-footer', on);
+      if (h) h.textContent = on ? 'Odebírejte novinky a získejte 10 % na první nákup' : orig.h;
+      if (p) p.textContent = on ? 'Kód vám pošleme e-mailem hned po přihlášení. Pak už jen akce a tipy na péči o vlasy.' : orig.p;
+      if (b) b.textContent = on ? 'Poslat slevu' : orig.b;
+    };
+    d.addEventListener('submit', function (e) {
+      if (e.target !== form || !box.classList.contains('ll-lh-footer')) return;
+      var email = form.querySelector('input[name="email"]');
+      if (!email || !email.value || !email.checkValidity()) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      lhSend(email.value.trim(), function (ok) {
+        if (!ok) { form.submit(); return; }
+        var msg = d.createElement('p');
+        msg.className = 'll-lh-footer__done';
+        msg.textContent = 'Hotovo. Kód je na cestě do vaší schránky, v košíku ho zadejte do pole Slevový kupón.';
+        form.parentNode.replaceChild(msg, form);
+      });
+    }, true);
+    sync();
+    if (window.MutationObserver) new MutationObserver(sync).observe(d.body, { childList: true, subtree: true });
+  }
+  onReady(welcomeFooter);
 })();
