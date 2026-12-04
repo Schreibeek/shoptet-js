@@ -1213,8 +1213,14 @@ document.addEventListener("DOMContentLoaded", function() {
     live: true,
     to: '2026-12-22T00:00:00+01:00',
     longHtml: '<strong>Doručíme do Vánoc</strong> · objednejte do <span class="ll-xmas__date">21.&nbsp;12.</span>',
-    shortHtml: '<strong>Doručíme do Vánoc</strong> · do <span class="ll-xmas__date">21.&nbsp;12.</span>'
+    shortHtml: '<strong>Doručíme do Vánoc</strong> · do <span class="ll-xmas__date">21.&nbsp;12.</span>',
+    // Lišta nad hlavičkou (DS PromoBar ll-promo--xmas), 21. 12. 2026 je pondělí
+    topLongHtml: '<strong>Doručíme do Vánoc</strong> · objednejte do pondělí <span class="ll-promo__date">21.&nbsp;12.</span>',
+    topShortHtml: '<strong>Doručíme do Vánoc</strong> · do <span class="ll-promo__date">21.&nbsp;12.</span>',
+    topHref: '/zvyhodnene-balicky/',
+    topLink: 'Vybrat dárek'
   };
+  var XMAS_TREE = '<path d="M12 2.5 7.5 9H10l-4.5 6.5h13L14 9h2.5z"/><path d="M12 15.5V21"/>';
   var xmasPreview = (function () {
     try {
       var m = location.search.match(/[?&]nahled-vanoce=([01])/);
@@ -1233,7 +1239,7 @@ document.addEventListener("DOMContentLoaded", function() {
       bar = d.createElement('div');
       bar.className = 'll-xmas ll-xmas--pine';
       bar.setAttribute('role', 'note');
-      bar.innerHTML = '<span class="ll-xmas__icon">' + icon('<path d="M12 2.5 7.5 9H10l-4.5 6.5h13L14 9h2.5z"/><path d="M12 15.5V21"/>') + '</span>' +
+      bar.innerHTML = '<span class="ll-xmas__icon">' + icon(XMAS_TREE) + '</span>' +
         '<span class="ll-xmas__text"><span class="ll-xmas__long">' + XMAS.longHtml + '</span><span class="ll-xmas__short">' + XMAS.shortHtml + '</span></span>';
       grid.appendChild(bar);
     }
@@ -1247,6 +1253,44 @@ document.addEventListener("DOMContentLoaded", function() {
       xmasWatched = true;
       new MutationObserver(check).observe(grid, { childList: true, characterData: true, subtree: true });
     }
+  }
+
+  // Vánoční lišta nad hlavičkou (DS PromoBar ll-promo--xmas): na celém webu do XMAS.to, v košíku ano, v dalších krocích
+  // objednávky ne. Kampaň s kódem a lištou (LedererCoupon) má přednost, nejvýš jedno promo. Zavřená se do konce návštěvy
+  // nevrací. Na mobilu kratší text bez odkazu, vede celá lišta. Výška do --ll-promo-h kvůli oknům Přihlášení a košíku.
+  function xmasTopBar() {
+    var b = d.body, KEY = 'llPromoClosed:xmas2026';
+    if (!b || d.querySelector('.ll-promo')) return;
+    if (!(XMAS.live || xmasPreview) || Date.now() >= Date.parse(XMAS.to)) return;
+    if (window.LedererCoupon && LedererCoupon.activeCampaigns().some(function (c) { return c.bar; })) return;
+    if (b.classList.contains('ordering-process') && !b.classList.contains('in-kosik')) return;
+    try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
+    var header = d.querySelector('.overall-wrapper > .top-navigation-bar') || d.getElementById('header');
+    if (!header || !header.parentNode) return;
+    var bar = d.createElement('div');
+    bar.className = 'll-promo ll-promo--xmas';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Doručení do Vánoc');
+    bar.innerHTML = '<span class="ll-promo__inner"><span class="ll-promo__icon">' + icon(XMAS_TREE) + '</span>' +
+      '<span class="ll-promo__text"><span class="ll-promo__long">' + XMAS.topLongHtml + '</span><span class="ll-promo__short">' + XMAS.topShortHtml + '</span></span>' +
+      '<a class="ll-promo__link" href="' + XMAS.topHref + '">' + XMAS.topLink + '</a></span>' +
+      '<button class="ll-promo__close" type="button" aria-label="Zavřít">' + icon('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>') + '</button>';
+    header.parentNode.insertBefore(bar, header);
+    b.classList.add('ll-has-promo');
+    var setH = function () { d.documentElement.style.setProperty('--ll-promo-h', (bar.parentNode ? bar.offsetHeight : 0) + 'px'); };
+    setH();
+    window.addEventListener('resize', setH);
+    bar.querySelector('.ll-promo__close').addEventListener('click', function (e) {
+      e.stopPropagation();
+      try { sessionStorage.setItem(KEY, '1'); } catch (err) {}
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+      b.classList.remove('ll-has-promo');
+      setH();
+    });
+    bar.addEventListener('click', function (e) {
+      if (e.target.closest('.ll-promo__close') || e.target.closest('a')) return;
+      if (window.matchMedia && window.matchMedia('(max-width: 767px)').matches) location.href = XMAS.topHref;
+    });
   }
 
   // Hodnocení jako v DS (ll-rating__value): hodnota s desetinnou čárkou do data-ll-value, CSS ji vypíše za hvězdy.
@@ -1515,6 +1559,8 @@ document.addEventListener("DOMContentLoaded", function() {
   onReady(deliveryNotice);
   xmasDelivery(); // hned, ať panel neposkočí
   onReady(xmasDelivery);
+  xmasTopBar(); // hned, ať se stránka po načtení neposune
+  onReady(xmasTopBar);
   // Prázdné odstavce z editoru (jen &nbsp;) na textových stránkách a v článcích dělají díry: označit a schovat (třída ll-blank v CSS).
   function blankParas() {
     qsa('body.type-page .pageArticleDetail [itemprop="about"] p, body.type-post .news-item-detail .text p').forEach(function (p) {
