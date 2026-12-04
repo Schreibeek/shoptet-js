@@ -1205,6 +1205,50 @@ document.addEventListener("DOMContentLoaded", function() {
     grid.appendChild(n);
   }
 
+  // Garance doručení do Vánoc (DS XmasDelivery, varianta 4 Jedle): pás na jeden řádek na konci .p-info-grid
+  // (pod cenou a dostupností, nad věrnostní slevou), jen u zboží skladem a jen do termínu (XMAS.to), pak zmizí sám.
+  // Termín 21. 12. potvrdil David 4. 12. 2026 (PPL: předání do 22. 12. = doručení do Štědrého dne).
+  // Náhled bez zapnutí: live false a ?nahled-vanoce=1 (pro tento prohlížeč do zavření okna), ?nahled-vanoce=0 vypne.
+  var XMAS = {
+    live: true,
+    to: '2026-12-22T00:00:00+01:00',
+    longHtml: '<strong>Doručíme do Vánoc</strong> · objednejte do <span class="ll-xmas__date">21.&nbsp;12.</span>',
+    shortHtml: '<strong>Doručíme do Vánoc</strong> · do <span class="ll-xmas__date">21.&nbsp;12.</span>'
+  };
+  var xmasPreview = (function () {
+    try {
+      var m = location.search.match(/[?&]nahled-vanoce=([01])/);
+      if (m) sessionStorage.setItem('llXmasPreview', m[1]);
+      return sessionStorage.getItem('llXmasPreview') === '1';
+    } catch (e) { return false; }
+  })();
+  var xmasWatched = false;
+  function xmasDelivery() {
+    if (!d.body || !d.body.classList.contains('type-detail')) return;
+    if (!(XMAS.live || xmasPreview) || Date.now() >= Date.parse(XMAS.to)) return;
+    var grid = d.querySelector('.p-info-grid');
+    if (!grid) return;
+    var bar = grid.querySelector('.ll-xmas');
+    if (!bar) {
+      bar = d.createElement('div');
+      bar.className = 'll-xmas ll-xmas--pine';
+      bar.setAttribute('role', 'note');
+      bar.innerHTML = '<span class="ll-xmas__icon">' + icon('<path d="M12 2.5 7.5 9H10l-4.5 6.5h13L14 9h2.5z"/><path d="M12 15.5V21"/>') + '</span>' +
+        '<span class="ll-xmas__text"><span class="ll-xmas__long">' + XMAS.longHtml + '</span><span class="ll-xmas__short">' + XMAS.shortHtml + '</span></span>';
+      grid.appendChild(bar);
+    }
+    // Jen skladem; u variant se dostupnost mění po výběru, proto hlídat změny v panelu (atributy ne, ať se to necyklí)
+    var check = function () {
+      var av = grid.querySelector('.availability-value') || d.querySelector('.availability-value');
+      bar.hidden = !(av && /skladem/i.test(av.textContent));
+    };
+    check();
+    if (!xmasWatched && window.MutationObserver) {
+      xmasWatched = true;
+      new MutationObserver(check).observe(grid, { childList: true, characterData: true, subtree: true });
+    }
+  }
+
   // Hodnocení jako v DS (ll-rating__value): hodnota s desetinnou čárkou do data-ll-value, CSS ji vypíše za hvězdy.
   // Karty ji mají v data-micro-rating-value, detail jen ve skrytém textu ("Průměrné hodnocení produktu je 4,6 z 5 hvězdiček").
   function ratings() {
@@ -1469,6 +1513,8 @@ document.addEventListener("DOMContentLoaded", function() {
   onReady(loyalty);
   deliveryNotice(); // hned, ať panel neposkočí (skript je v patičce, panel už je v HTML)
   onReady(deliveryNotice);
+  xmasDelivery(); // hned, ať panel neposkočí
+  onReady(xmasDelivery);
   // Prázdné odstavce z editoru (jen &nbsp;) na textových stránkách a v článcích dělají díry: označit a schovat (třída ll-blank v CSS).
   function blankParas() {
     qsa('body.type-page .pageArticleDetail [itemprop="about"] p, body.type-post .news-item-detail .text p').forEach(function (p) {
