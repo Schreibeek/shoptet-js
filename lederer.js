@@ -1652,6 +1652,24 @@ document.addEventListener("DOMContentLoaded", function() {
     } catch (e) {}
     return false;
   }
+  // Zavření okna křížkem: LeadHub si do localStorage zapíše zákaz (bublina by na dalších stránkách zmizela na den,
+  // ostatní pop-upy na hodinu). Nově přidané zákazy hned smažeme, bublina pak zůstane jako kolečko.
+  function lhUnban() {
+    var K = '_lhis_popup', before;
+    try { before = JSON.parse(localStorage.getItem(K) || '{}'); } catch (e) { return; }
+    var same = function (a, b) { return JSON.stringify(a || null) === JSON.stringify(b || null); };
+    setTimeout(function () {
+      try {
+        var o = JSON.parse(localStorage.getItem(K) || '{}'), ch = false;
+        Object.keys(o).forEach(function (k) {
+          ['ban', 'generalBan'].forEach(function (f) {
+            if (o[k] && o[k][f] && !same(o[k][f], before[k] && before[k][f])) { delete o[k][f]; ch = true; }
+          });
+        });
+        if (ch) localStorage.setItem(K, JSON.stringify(o));
+      } catch (e) {}
+    }, 400);
+  }
   function lhInput() { return d.querySelector('body > div > div > input[placeholder="Váš e-mail"]'); }
   function welcomeBubble() {
     var host = null, busy = false;
@@ -1688,7 +1706,7 @@ document.addEventListener("DOMContentLoaded", function() {
         return;
       }
       var x = e.target.closest && e.target.closest('.ll-lh--panel > span:first-child');
-      if (x && !x.parentNode.classList.contains('ll-lh--done')) lhMini(true);
+      if (x && !x.parentNode.classList.contains('ll-lh--done')) { lhMini(true); lhUnban(); }
     }, true);
     tag();
     if (window.MutationObserver) new MutationObserver(tag).observe(d.body, { childList: true, subtree: true });
