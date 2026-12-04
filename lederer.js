@@ -1185,8 +1185,9 @@ document.addEventListener("DOMContentLoaded", function() {
   // pod cenou a dostupností, nad věrnostní slevou. Dočasně od 4. 11. 2026 pro GelaVis Dual Hyaluronate 30, 90 a 360
   // (výchozí kategorie /gelavis/, body.in-gelavis): dodavatel pro český trh má potíže s dodávkami.
   // Po vyřešení dodávek smazat tuto funkci, její volání a pravidla .ll-notice v lederer.css.
+  // 4. 12. 2026 vypnuto (David: ostatní obchody se stejným dodavatelem hlášku nemají), show vrací false.
   var NOTICE = {
-    show: function () { return d.body.classList.contains('type-detail') && d.body.classList.contains('in-gelavis'); },
+    show: function () { return false && d.body.classList.contains('type-detail') && d.body.classList.contains('in-gelavis'); },
     title: 'Doručení se může o několik dní opozdit',
     text: 'Dodavatel GelaVis pro český trh má potíže s dodávkami. Týká se to celého českého trhu, ne jen našeho obchodu. Objednat můžete jako obvykle.'
   };
