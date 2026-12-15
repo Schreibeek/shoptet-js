@@ -180,6 +180,70 @@ var LedererCoupon = (function() {
                 title: "Black Friday: -10&nbsp;% na Authentic Beauty Concept",
                 perex: "Šampony, masky, styling i vánoční sady Authentic Beauty Concept teď o&nbsp;10&nbsp;% levněji. Stačí v&nbsp;košíku zadat kód, akce platí do pondělí 30.&nbsp;11."
             }
+        },
+        // AKCE10, blesková akce -10 % na téměř celý e-shop (DS v2, varianta D „šampaň a zlato“, David 15. 12. 2026).
+        // Příznak v adminu se nepoužívá: scope "all" ho doplní všem produktům, na které kupón platí. Výjimky odpovídají
+        // šabloně kupónu id 105 (výrobci ZENZ, Ma vie element, Lukáš Lederer, příznaky Akce a Výprodej) + produkt bez
+        // značky (Dýško). Na detailu se značka bere z data layeru, v kartách z adres produktů (excludePaths, stav 15. 12. 2026).
+        // live: false = na webu nic, jen náhled ?nahled-akce=1. Spuštění: termín from/to + texty s datem, live: true,
+        // a v adminu kupónu AKCE10 stejné Platný od/do. Termín níž je ZÁSTUPNÝ, čeká na schválení Lukášem.
+        {
+            flag: "flag-akce10",
+            theme: "flash",
+            live: false,
+            label: "Blesková akce",
+            percent: 10,
+            code: "AKCE10",
+            from: "2026-12-30T00:00:00+01:00",
+            to: "2026-12-31T00:00:00+01:00",
+            scope: "all",
+            excludeBrands: ["ZENZ", "MA VIE ELEMENT", "LUKÁŠ LEDERER"],
+            excludeFlags: ["flag-action", "flag-vyprodej"],
+            excludePaths: [
+                "/vlasova-pece-2/zenz-shampoo-pure-no-01/", "/vlasova-pece-2/zenz-conditioner-pure-no-02/",
+                "/vlasova-pece-2/zenz-treatment-pure-no-03/", "/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/",
+                "/vlasova-pece-2/zenz-conditioner-sweet-sense-no-05/", "/vlasova-pece-2/zenz-shampoo-deep-wood-no-07-osetrujici-hydratacni-sampon/",
+                "/vlasova-pece-2/zenz-conditioner-deep-wood-no-08/", "/vlasova-pece-2/zenz-shampoo-menthol-no-10/",
+                "/vlasova-pece-2/zenz-conditioner-menthol-no-11/", "/vlasova-pece-2/zenz-treatment-shampoo-rhassoul-no-16/",
+                "/vlasova-pece-2/zenz-shampoo-cactus-no-17/", "/vlasova-pece-2/zenz-conditioner-cactus-no-18/",
+                "/styling-2/zenz-styling-gel-sweet-orange-no-12/", "/styling-2/zenz-hair-styling-mousse-orange-no-91-extra-volume/",
+                "/styling-2/zenz-hair-styling-mousse-pure-no-90-extra-volume/", "/styling-2/zenz-finishing-hair-spray-pure-no-88-strong-hold/",
+                "/styling-2/zenz-volume-hair-spray-no-86-medium-hold/", "/styling-2/zenz-salt-spray-sweet-orange-no-15-medium-hold/",
+                "/styling-2/zenz-salt-spray-water-pure-no-14-medium-hold/", "/styling-2/zenz-styling-wax-pure-no-09/",
+                "/styling-2/zenz-styling-paste-pure-no-06/", "/styling-2/zenz-copenhagen-hair-powder-pure-no-89/",
+                "/vlasova-pece-2/zenz-hair-rinse-treatment-fresh-herbs-no-87/", "/plet-a-pokozka/zenz-oil-treatment-deep-wood-no-99/",
+                "/plet-a-pokozka/zenz-oil-treatment-healing-sense-no-98/", "/plet-a-pokozka/zenz-oil-treatment-pure-no-97/",
+                "/plet-a-pokozka/zenz-oil-treatment-sweet-mint-no-96/", "/plet-a-pokozka/zenz-face-cream-pure-no-101/",
+                "/plet-a-pokozka/zenz-antiage-face-cream-deep-wood-no-100/", "/zenz/darkovy-balicek-zenz-cactus-intenzivni-hydratace-a-vyziva/",
+                "/zenz/stylingovy-gel-s-cistym-slozenim-zenz-styling-gel-sweet-orange-no-13-130-ml/", "/vlasova-pece-2/intenzivne-hydratacni-sampon-s-cistym-slozenim--zenz-shampoo-cactus-pure-no-20-250-ml/",
+                "/vlasova-pece-2/intenzivne-hydratacni-kondicioner-s-cistym-slozenim--zenz--conditioner-cactus-pure-no-21-250-ml/", "/vlasova-pece-2/vyzivujici-jilovy-sampon-s-cistym-slozenim-zenz-treatment-shampoo-rhassoul-no-19-230-ml/",
+                "/styling-2/stylingovy-gel-zenz-styling-gel-pure-no-13-130-ml/", "/zenz/prirodni-sprchovy-gel-bez-parfemace-zenz-body-wash-pure-no-40/",
+                "/zenz/prirodni-mydlo-na-ruce-bez-parfemace-zenz-hand-wash-pure-no--44--250-ml/", "/zenz/prirodni-mydlo-na-ruce-s-jemnou-kvetinovou-vuni-zenz-hand-wash-bloossom-no--45-250-ml/",
+                "/zenz/prirodni-krem-na-ruce-s-jemnou-kvetinovou-vuni-zenz-hand-cream-blossom-no--47-130-ml/", "/zenz/prirodni-krem-na-ruce-bez-parfemace-zenz-hand-cream-pure-no-46-130ml/",
+                "/zenz/vanocni-balicek-zenz-sweet-sense-pro-posileni-jemnych-vlasu-2/", "/zenz/vanocni-balicek-zenz-pure-pro-citlivou-pokozku-hlavy/",
+                "/vlasova-pece-2/sampon-proti-vypadavani-vlasu-stimulating-hair-shampoo-pure-no-22-250-ml/", "/vlasova-pece-2/bezoplachove-tonikum-proti-vypadavani-vlasu-zenz-anti-hair-loss-scalp-tonic-pure-no-23/",
+                "/vlasova-pece-2/sampon-pro-blond-a-sede-vlasy-silver-shampoo-purple-pure-no--24-250-ml/", "/doplnky-stravy-ma-vie-element/kyselina-hyaluronova-ma-vie-element-intelligent-ha-15-kapsli/",
+                "/doplnky-stravy-ma-vie-element/kyselina-hyaluronova-ma-vie-element-intelligent-ha-30-kapsli/", "/doplnky-stravy-ma-vie-element/kyselina-hyaluronova-ma-vie-element-intelligent-ha-90-kapsli/",
+                "/ma-vie-element/kloubni-pripravek-ma-vide-element-enzo-chondr/", "/ma-vie-element/hydratacni-krem-ma-vie-element-derma-vie/",
+                "/ma-vie-element/hydratacni-zklidnujici-serum-ma-vie-element-derma-vie/", "/ma-vie-element/hydratacni-serum-ma-vie-element-derma-vie/",
+                "/ma-vie-element/balzam-na-rty-ma-vie-element-derma-vie/", "/kosmetika-ma-vie-element/telove-mleko-ma-vie-element-derma-vie-400-ml/",
+                "/kosmetika-ma-vie-element/myci-gel-na-oblicej-a-telo-ma-vie-element-derma-vie-400-ml/", "/doplnky-stravy-ma-vie-element/podpora-imunity-a-vitality-ma-vie-element-re-genesis-60-kapsli/",
+                "/kosmetika-ma-vie-element/vyzivujici-tonikum-s-kyselinou-hyaluronovou-ma-vie-element-derma-vie---nourishing-tonic-toner-200-ml/", "/kosmetika-ma-vie-element/dokonale-cistici-odlicovaci-mleko-ma-vie-element-derma-vie---perfect-clean-removing-milk-200-ml/",
+                "/doplnky-stravy-ma-vie-element/ma-vie-element-intelligent-beast-ha-60-kapsli/", "/ma-vie-element/ocni-krem-derma-vie-age-control/",
+                "/doplnky-stravy-ma-vie-element/horcik-ma-vie-element-magnesium-day-active-60-kapsli/", "/doplnky-stravy-ma-vie-element/horcik-ma-vie-element-magnesium-night-relax-60-kapsli/",
+                "/zvyhodnene-balicky/poukaz-na-500-kc/", "/zvyhodnene-balicky/poukaz-na-1000-kc/",
+                "/zvyhodnene-balicky/poukaz-na-2000-kc/", "/zvyhodnene-balicky/poukaz-na-3000-kc/",
+                "/zvyhodnene-balicky/poukaz-na-4000-kc/", "/zvyhodnene-balicky/poukaz-na-5000-kc/",
+                "/nastroje-hrebeny-a-kartace/kartac-na-vlasy-black/", "/nastroje-hrebeny-a-kartace/kartac-na-vlasy-black-2/",
+                "/sluzby/dysko-pro-eshop/"
+            ],
+            bar: {
+                html: "<strong>na téměř celý e-shop</strong> s&nbsp;kódem",
+                tailHtml: " · jen do pondělí 21.&nbsp;12.",
+                shortHtml: "s&nbsp;kódem",
+                href: "/znacky/",
+                link: "Nakupovat"
+            }
         }
     ];
     // Starší příznaky s textem „-9% s kódem DEVITKA“ (procenta a kód se čtou z textu)
@@ -198,7 +262,7 @@ var LedererCoupon = (function() {
     })();
 
     function started(c) { return Date.now() >= Date.parse(c.from); }
-    function running(c) { var now = Date.now(); return now >= Date.parse(c.from) && now < Date.parse(c.to); }
+    function running(c) { var now = Date.now(); return c.live !== false && now >= Date.parse(c.from) && now < Date.parse(c.to); }
     function active(c) { return running(c) || (previewOn && Date.now() < Date.parse(c.to)); }
     function activeCampaigns() { return CAMPAIGNS.filter(active); }
 
@@ -346,6 +410,55 @@ var LedererCoupon = (function() {
         return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     }
 
+    // Kampaň na celý e-shop (scope "all"): platí na produkt? Na detailu podle značky z data layeru a příznaků
+    // v nákupní části, v kartě podle adresy produktu a příznaků karty.
+    function eligibleDetail(c) {
+        var p = null;
+        try { p = getShoptetDataLayer("product"); } catch (e) {}
+        if (!p) return false;
+        var brand = String(p.manufacturer || "").trim().toUpperCase();
+        if (!brand || (c.excludeBrands || []).indexOf(brand) >= 0) return false;
+        if (pathExcluded(c, location.pathname)) return false;
+        var box = document.querySelector(".p-image-wrapper") || document.querySelector(".p-detail-inner") || document;
+        return !hasFlag(box, c, true);
+    }
+    function eligibleCard(c, card) {
+        var a = card.querySelector("a.name") || card.querySelector("a.image") || card.querySelector("a[href]");
+        if (!a) return false;
+        var path = "";
+        try { path = new URL(a.getAttribute("href"), location.href).pathname; } catch (e) { return false; }
+        if (pathExcluded(c, path)) return false;
+        return !hasFlag(card, c, false);
+    }
+    function pathExcluded(c, path) {
+        return (c.excludePaths || []).indexOf(path) >= 0;
+    }
+    function hasFlag(scope, c, skipCards) {
+        var sel = (c.excludeFlags || []).map(function(f) { return "." + f; }).join(", ");
+        if (!sel) return false;
+        var els = scope.querySelectorAll(sel);
+        for (var i = 0; i < els.length; i++) {
+            if (skipCards && (els[i].closest(".p") || els[i].closest(".product"))) continue;
+            return true;
+        }
+        return false;
+    }
+
+    // Štítek kampaně jako příznak Shoptetu (třída c.flag, ať ho najde zbytek skriptů). Blesková akce: dělený štítek
+    // „BLESKOVÁ AKCE | -10 %“ (DS v2, varianta D).
+    function makeFlag(c, extraClass) {
+        var s = document.createElement("span");
+        s.className = "flag " + c.flag + (extraClass ? " " + extraClass : "");
+        if (c.theme === "flash") {
+            s.className += " ll-flag-split";
+            s.innerHTML = '<span class="ll-flag-split__label">' + c.label + '</span><span class="ll-flag-split__pct">\u2212' + c.percent + '\u00a0%</span>';
+            s.setAttribute("aria-label", c.label + " -" + c.percent + " % s kódem " + c.code);
+        } else {
+            s.textContent = c.label;
+        }
+        return s;
+    }
+
     return {
         separators: separators,
         readVisibleText: readVisibleText,
@@ -359,6 +472,9 @@ var LedererCoupon = (function() {
         campaignFor: campaignFor,
         flagSelectors: flagSelectors,
         started: started,
+        eligibleDetail: eligibleDetail,
+        eligibleCard: eligibleCard,
+        makeFlag: makeFlag,
         preview: function() { return previewOn; }
     };
 })();
@@ -368,14 +484,9 @@ var LedererCoupon = (function() {
 document.addEventListener("DOMContentLoaded", function() {
     if (!LedererCoupon.preview()) return;
     LedererCoupon.activeCampaigns().forEach(function(c) {
-        if (LedererCoupon.started(c) || !c.brand) return;
+        if (c.scope === "all" || LedererCoupon.started(c) || !c.brand) return;
         var brand = c.brand.toUpperCase();
-        var make = function() {
-            var s = document.createElement("span");
-            s.className = "flag " + c.flag + " ll-preview-flag";
-            s.textContent = c.label;
-            return s;
-        };
+        var make = function() { return LedererCoupon.makeFlag(c, "ll-preview-flag"); };
         try {
             var p = getShoptetDataLayer("product");
             if (p && String(p.manufacturer || "").toUpperCase() === brand && !document.querySelector("#main-slider ." + c.flag + ", .p-detail-inner ." + c.flag)) {
@@ -404,6 +515,50 @@ document.addEventListener("DOMContentLoaded", function() {
         addToCards();
         ["ShoptetDOMPageContentLoaded", "ShoptetDOMPageMoreProductsLoaded"].forEach(function(evt) {
             document.addEventListener(evt, function() { setTimeout(addToCards, 50); });
+        });
+    });
+});
+
+// Kampaň na celý e-shop (scope "all", např. AKCE10): příznak kampaně doplníme každému produktu, na který kupón
+// platí, na detailu i v kartách (výjimky v LedererCoupon.eligibleDetail/eligibleCard). Zbytek (akce v nákupním
+// panelu, cena s kódem v kartě) pak jede přes příznak jako u kampaní z adminu. Jen po dobu kampaně nebo v náhledu.
+document.addEventListener("DOMContentLoaded", function() {
+    LedererCoupon.activeCampaigns().forEach(function(c) {
+        if (c.scope !== "all") return;
+        if (document.body && document.body.classList.contains("type-detail") && LedererCoupon.eligibleDetail(c)
+            && !document.querySelector(".p-image-wrapper ." + c.flag + ", #main-slider ." + c.flag)) {
+            var box = document.querySelector("#main-slider .flags, .p-image-wrapper .flags, .p-image .flags");
+            if (!box) {
+                var holder = document.querySelector(".p-image-wrapper") || document.querySelector(".p-image");
+                if (holder) {
+                    box = document.createElement("div");
+                    box.className = "flags flags-default flags-inline";
+                    holder.insertBefore(box, holder.firstChild);
+                }
+            }
+            if (box) box.insertBefore(LedererCoupon.makeFlag(c), box.firstChild);
+        }
+        var addToCards = function() {
+            var cards = document.querySelectorAll(".p");
+            for (var i = 0; i < cards.length; i++) {
+                var card = cards[i];
+                if (card.querySelector("." + c.flag) || !LedererCoupon.eligibleCard(c, card)) continue;
+                var flags = card.querySelector(".flags");
+                if (!flags) {
+                    var img = card.querySelector(".image");
+                    if (!img) continue;
+                    flags = document.createElement("div");
+                    flags.className = "flags flags-default";
+                    img.appendChild(flags);
+                }
+                flags.insertBefore(LedererCoupon.makeFlag(c), flags.firstChild);
+            }
+        };
+        addToCards();
+        var t = null;
+        var later = function() { clearTimeout(t); t = setTimeout(addToCards, 50); };
+        ["ShoptetDOMPageContentLoaded", "ShoptetDOMPageMoreProductsLoaded", "ShoptetDOMSearchResultsLoaded", "ShoptetDOMContentChanged"].forEach(function(evt) {
+            document.addEventListener(evt, later);
         });
     });
 });
@@ -456,10 +611,20 @@ document.addEventListener("DOMContentLoaded", function() {
     var banner = document.createElement("div");
     banner.className = "ll-code-note";
 
+    var flash = !!(campaign && campaign.theme === "flash");
     var main = span("ll-code-note__main", "");
-    main.appendChild(span("ll-badge ll-badge--campaign", info.label || "Akce"));
     var txt = document.createElement("span");
-    txt.appendChild(document.createTextNode("-" + discount + "\u00a0% s\u00a0kódem "));
+    if (flash) {
+        // Blesková akce (DS v2, varianta D): lístek se zlatým útržkem „-10 %“, nad kódem titulek kampaně
+        banner.className += " ll-code-note--flash";
+        banner.appendChild(span("ll-code-note__stub", "\u2212" + discount + "\u00a0%"));
+        main.appendChild(span("ll-code-note__eyebrow", info.label || "Akce"));
+        txt.className = "ll-code-note__line";
+        txt.appendChild(document.createTextNode("S\u00a0kódem "));
+    } else {
+        main.appendChild(span("ll-badge ll-badge--campaign", info.label || "Akce"));
+        txt.appendChild(document.createTextNode("-" + discount + "\u00a0% s\u00a0kódem "));
+    }
     txt.appendChild(span("ll-code-note__code", code));
     main.appendChild(txt);
     banner.appendChild(main);
@@ -476,7 +641,15 @@ document.addEventListener("DOMContentLoaded", function() {
     banner.appendChild(hint);
 
     wrap.appendChild(banner);
-    anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
+    // Akce patří hned pod cenu a dostupnost, nad garanci doručení do Vánoc (David 15. 12. 2026): je-li panel
+    // .p-info-grid, jde do něj jako celý řádek (pořadí řeší CSS), jinak za cenu jako dřív.
+    var grid = document.querySelector(".p-info-grid");
+    if (grid) {
+        wrap.className += " ll-code-note-wrap--grid";
+        grid.insertBefore(wrap, grid.querySelector(".ll-xmas, .ll-notice"));
+    } else {
+        anchor.parentNode.insertBefore(wrap, anchor.nextSibling);
+    }
 
     // POZOR: deklarace musi byt nad volanim init funkci — `var x = ...` se vykonava
     // az na svem radku a prepsalo by referenci nastavenou uvnitr enableApply().
@@ -933,13 +1106,14 @@ document.addEventListener("DOMContentLoaded", function() {
 
     var X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
     var codeHtml = ' <span class="ll-promo__code">' + c.code + '</span>';
+    var flash = c.theme === "flash";
     var bar = document.createElement("div");
-    bar.className = "ll-promo ll-promo--campaign";
+    bar.className = "ll-promo ll-promo--campaign" + (flash ? " ll-promo--flash" : "");
     bar.setAttribute("role", "region");
     bar.setAttribute("aria-label", "Aktuální akce");
     bar.innerHTML =
-        '<span class="ll-badge ll-badge--campaign">' + c.label + '</span>' +
-        '<span class="ll-promo__text"><span class="ll-promo__long">' + c.bar.html + codeHtml + '</span>' +
+        (flash ? LedererCoupon.makeFlag(c, "ll-promo__badge").outerHTML : '<span class="ll-badge ll-badge--campaign">' + c.label + '</span>') +
+        '<span class="ll-promo__text"><span class="ll-promo__long">' + c.bar.html + codeHtml + (c.bar.tailHtml || "") + '</span>' +
         '<span class="ll-promo__short">' + (c.bar.shortHtml || c.bar.html) + codeHtml + '</span></span>' +
         (c.bar.href ? '<a class="ll-promo__link" href="' + c.bar.href + '">' + (c.bar.link || "Nakupovat") + '</a>' : '') +
         '<button class="ll-promo__close" type="button" aria-label="Zavřít">' + X + '</button>';
