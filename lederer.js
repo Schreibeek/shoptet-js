@@ -1385,8 +1385,10 @@ document.addEventListener("DOMContentLoaded", function() {
   // (pod cenou a dostupností, nad věrnostní slevou), jen u zboží skladem a jen do termínu (XMAS.to), pak zmizí sám.
   // Termín 21. 12. potvrdil David 4. 12. 2026 (PPL: předání do 22. 12. = doručení do Štědrého dne).
   // Náhled bez zapnutí: live false a ?nahled-vanoce=1 (pro tento prohlížeč do zavření okna), ?nahled-vanoce=0 vypne.
+  // 15. 12. 2026 večer David: garance doručení do Vánoc se ruší → live: false (pás v panelu i lišta zmizí).
+  // Znovu zapnout = live: true (a případně nové datum v textech a XMAS.to).
   var XMAS = {
-    live: true,
+    live: false,
     to: '2026-12-22T00:00:00+01:00',
     longHtml: '<strong>Doručíme do Vánoc</strong> · objednejte do <span class="ll-xmas__date">21.&nbsp;12.</span>',
     shortHtml: '<strong>Doručíme do Vánoc</strong> · do <span class="ll-xmas__date">21.&nbsp;12.</span>',
