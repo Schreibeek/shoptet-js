@@ -198,7 +198,9 @@ var LedererCoupon = (function() {
             to: "2026-12-31T00:00:00+01:00",
             scope: "all",
             excludeBrands: ["ZENZ", "MA VIE ELEMENT", "LUKÁŠ LEDERER"],
-            excludeFlags: ["flag-action", "flag-vyprodej"],
+            // flag-discount (přeškrtnutá cena): v blocích „Nejprodávanější“ Shoptet nekreslí příznak Výprodej, jen slevu;
+            // zboží, které zákazník vidí zlevněné, akcí s kódem raději neoznačujeme vůbec.
+            excludeFlags: ["flag-action", "flag-vyprodej", "flag-discount"],
             excludePaths: [
                 "/vlasova-pece-2/zenz-shampoo-pure-no-01/", "/vlasova-pece-2/zenz-conditioner-pure-no-02/",
                 "/vlasova-pece-2/zenz-treatment-pure-no-03/", "/vlasova-pece-2/zenz-shampoo-sweet-sense-no-04/",
