@@ -190,12 +190,13 @@ var LedererCoupon = (function() {
         {
             flag: "flag-akce10",
             theme: "flash",
-            live: false,
+            live: true,
             label: "Blesková akce",
             percent: 10,
             code: "AKCE10",
-            from: "2026-12-30T00:00:00+01:00",
-            to: "2026-12-31T00:00:00+01:00",
+            // Schváleno 15. 12. 2026 večer, platí do pondělí 21. 12. včetně (kupón v adminu 15.–21. 12. 2026)
+            from: "2026-12-15T00:00:00+01:00",
+            to: "2026-12-22T00:00:00+01:00",
             scope: "all",
             excludeBrands: ["ZENZ", "MA VIE ELEMENT", "LUKÁŠ LEDERER"],
             // flag-discount (přeškrtnutá cena): v blocích „Nejprodávanější“ Shoptet nekreslí příznak Výprodej, jen slevu;
