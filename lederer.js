@@ -244,8 +244,15 @@ var LedererCoupon = (function() {
                 html: "<strong>na téměř celý e-shop</strong> s&nbsp;kódem",
                 tailHtml: " · jen do pondělí 21.&nbsp;12.",
                 shortHtml: "s&nbsp;kódem",
-                href: "/znacky/",
+                href: "/akce/",
                 link: "Nakupovat"
+            },
+            // Stránka akce = kategorie „Blesková akce“ (id 1968, /akce/), plní ji skrytý příznak „Blesková akce AKCE10“
+            // (id 222, nezobrazuje se, štítek kreslí tento skript). Odkazují na ni lišta, NWL i bannery (David 16. 12.).
+            page: {
+                path: "/akce/",
+                title: "Blesková akce: \u221210&nbsp;% s&nbsp;kódem AKCE10",
+                perex: "Šampony, péče, styling i dárkové sady o&nbsp;10&nbsp;% výhodněji. Stačí v&nbsp;košíku zadat kód, akce platí do pondělí 21.&nbsp;12."
             }
         }
     ];
