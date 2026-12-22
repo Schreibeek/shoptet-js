@@ -1406,6 +1406,17 @@ document.addEventListener("DOMContentLoaded", function() {
     topHref: '/zvyhodnene-balicky/',
     topLink: 'Vybrat dárek'
   };
+  // Poslední záchrana: lišta na dárkové poukazy (22. 12. 2026), stejný vzhled jako lišta garance. Poukaz posílá e-mailem
+  // doplněk Digitální produkty. Mimo /poukazy/ a objednávku, po Štědrém dni zmizí sama. Vypnout = live: false.
+  var VOUCHER = {
+    live: true,
+    to: '2026-12-25T00:00:00+01:00',
+    topLongHtml: '<strong>Poslední záchrana pod stromeček</strong> · dárkový poukaz přijde e-mailem',
+    topShortHtml: '<strong>Poslední záchrana</strong> · poukaz do e-mailu',
+    topHref: '/poukazy/',
+    topLink: 'Vybrat poukaz'
+  };
+  var GIFT = '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>';
   var XMAS_TREE = '<path d="M12 2.5 7.5 9H10l-4.5 6.5h13L14 9h2.5z"/><path d="M12 15.5V21"/>';
   var xmasPreview = (function () {
     try {
@@ -1441,25 +1452,29 @@ document.addEventListener("DOMContentLoaded", function() {
     }
   }
 
-  // Vánoční lišta nad hlavičkou (DS PromoBar ll-promo--xmas): na celém webu do XMAS.to, v košíku ano, v dalších krocích
+  // Vánoční lišta nad hlavičkou (DS PromoBar ll-promo--xmas): na celém webu do cfg.to, v košíku ano, v dalších krocích
   // objednávky ne. Kampaň s kódem a lištou (LedererCoupon) má přednost, nejvýš jedno promo. Zavřená se do konce návštěvy
   // nevrací. Na mobilu kratší text bez odkazu, vede celá lišta. Výška do --ll-promo-h kvůli oknům Přihlášení a košíku.
+  // Bez garance (XMAS) se ve stejné liště ukazuje poukaz (VOUCHER), ten ale v celé objednávce a na /poukazy/ ne.
   function xmasTopBar() {
-    var b = d.body, KEY = 'llPromoClosed:xmas2026';
+    var b = d.body, now = Date.now();
+    var delivery = (XMAS.live || xmasPreview) && now < Date.parse(XMAS.to);
+    var cfg = delivery ? XMAS : VOUCHER;
+    var KEY = delivery ? 'llPromoClosed:xmas2026' : 'llPromoClosed:poukaz2026';
     if (!b || d.querySelector('.ll-promo')) return;
-    if (!(XMAS.live || xmasPreview) || Date.now() >= Date.parse(XMAS.to)) return;
+    if (!delivery && (!VOUCHER.live || now >= Date.parse(VOUCHER.to) || location.pathname.indexOf(VOUCHER.topHref) === 0)) return;
     if (window.LedererCoupon && LedererCoupon.activeCampaigns().some(function (c) { return c.bar; })) return;
-    if (b.classList.contains('ordering-process') && !b.classList.contains('in-kosik')) return;
+    if (b.classList.contains('ordering-process') && !(delivery && b.classList.contains('in-kosik'))) return;
     try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
     var header = d.querySelector('.overall-wrapper > .top-navigation-bar') || d.getElementById('header');
     if (!header || !header.parentNode) return;
     var bar = d.createElement('div');
     bar.className = 'll-promo ll-promo--xmas';
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Doručení do Vánoc');
-    bar.innerHTML = '<span class="ll-promo__inner"><span class="ll-promo__icon">' + icon(XMAS_TREE) + '</span>' +
-      '<span class="ll-promo__text"><span class="ll-promo__long">' + XMAS.topLongHtml + '</span><span class="ll-promo__short">' + XMAS.topShortHtml + '</span></span>' +
-      '<a class="ll-promo__link" href="' + XMAS.topHref + '">' + XMAS.topLink + '</a></span>' +
+    bar.setAttribute('aria-label', delivery ? 'Doručení do Vánoc' : 'Dárkové poukazy');
+    bar.innerHTML = '<span class="ll-promo__inner"><span class="ll-promo__icon">' + icon(delivery ? XMAS_TREE : GIFT) + '</span>' +
+      '<span class="ll-promo__text"><span class="ll-promo__long">' + cfg.topLongHtml + '</span><span class="ll-promo__short">' + cfg.topShortHtml + '</span></span>' +
+      '<a class="ll-promo__link" href="' + cfg.topHref + '">' + cfg.topLink + '</a></span>' +
       '<button class="ll-promo__close" type="button" aria-label="Zavřít">' + icon('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>') + '</button>';
     header.parentNode.insertBefore(bar, header);
     b.classList.add('ll-has-promo');
@@ -1475,7 +1490,7 @@ document.addEventListener("DOMContentLoaded", function() {
     });
     bar.addEventListener('click', function (e) {
       if (e.target.closest('.ll-promo__close') || e.target.closest('a')) return;
-      if (window.matchMedia && window.matchMedia('(max-width: 767px)').matches) location.href = XMAS.topHref;
+      if (window.matchMedia && window.matchMedia('(max-width: 767px)').matches) location.href = cfg.topHref;
     });
   }
 
