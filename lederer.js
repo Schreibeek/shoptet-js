@@ -1411,8 +1411,8 @@ document.addEventListener("DOMContentLoaded", function() {
   var VOUCHER = {
     live: true,
     to: '2026-12-25T00:00:00+01:00',
-    topLongHtml: '<strong>Poslední záchrana pod stromeček</strong> · dárkový poukaz přijde e-mailem',
-    topShortHtml: '<strong>Poslední záchrana</strong> · poukaz mailem',
+    topLongHtml: '<strong>Poslední záchrana pod stromeček</strong> · dárkové poukazy odesíláme ihned',
+    topShortHtml: '<strong>Poslední záchrana</strong> · poukazy ihned',
     topHref: '/poukazy/',
     topLink: 'Vybrat poukaz'
   };
