@@ -1376,8 +1376,8 @@ document.addEventListener("DOMContentLoaded", function() {
       return this.live && Date.now() < Date.parse(this.to) &&
         d.body.classList.contains('type-detail') && d.body.classList.contains('in-gelavis');
     },
-    title: 'Objednávky odešleme až po 4.\u00a01.',
-    text: 'Týká se objednávek s\u00a0GelaVis Dual Hyaluronate. Objednat můžete už teď.'
+    title: 'Odešleme až po 4.\u00a01.',
+    text: 'Platí pro objednávky s\u00a0GelaVis. Objednat můžete už\u00a0teď.'
   };
   function deliveryNotice() {
     if (!d.body || !NOTICE.show()) return;
