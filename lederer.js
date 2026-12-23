@@ -1368,15 +1368,15 @@ document.addEventListener("DOMContentLoaded", function() {
   // Upozornění na pozdější odeslání v nákupním panelu (DS DeliveryNotice, varianta A): celý řádek na konci .p-info-grid,
   // pod cenou a dostupností, nad věrnostní slevou. Jen GelaVis Dual Hyaluronate 30, 90 a 360 (výchozí kategorie /gelavis/,
   // body.in-gelavis). 4. 11. až 4. 12. 2026 tu byla hláška o potížích dodavatele, teď objednávky s GelaVis odcházejí
-  // až po 4. 1. 2027 (Andy 22. 12. 2026). Po NOTICE.to zmizí sama. Vypnout dřív = live: false.
+  // 4. 1. 2027 (Andy 22. 12., datum upřesnil David 23. 12. 2026). Od 4. 1. zmizí sama (NOTICE.to). Vypnout dřív = live: false.
   var NOTICE = {
     live: true,
-    to: '2027-01-05T00:00:00+01:00',
+    to: '2027-01-04T00:00:00+01:00',
     show: function () {
       return this.live && Date.now() < Date.parse(this.to) &&
         d.body.classList.contains('type-detail') && d.body.classList.contains('in-gelavis');
     },
-    title: 'Odešleme až po 4.\u00a01.',
+    title: 'Odešleme 4.\u00a01.',
     text: 'Platí pro objednávky s\u00a0GelaVis. Objednat můžete už\u00a0teď.'
   };
   function deliveryNotice() {
